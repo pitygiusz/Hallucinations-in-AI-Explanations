@@ -150,6 +150,61 @@ in the new checkpoint; `--resume` restores them without needing the source files
 Supplying exclusion files again on resume must produce the same excluded IDs.
 Without `--exclude-from`, sampling is unchanged.
 
+### Repair truncated Eden generations
+
+Use [eden_retry_gemma.py](Experiments/eden/eden_retry_gemma.py) or
+[eden_retry_qwen.py](Experiments/eden/eden_retry_qwen.py). Both use the shared
+[eden_retry_common.py](Experiments/eden/eden_retry_common.py) and import their
+matching original generation script from the same directory. By default they
+repair both existing 125-chart batches with `--max-new-tokens 4096`.
+
+Selection includes truncation, empty/missing final answers, parser failures,
+and damaged verification drafts. It does not judge factual correctness. Older
+Gemma drafts lack truncation metadata, so missing final answers or missing
+end-of-turn tokens conservatively trigger draft regeneration. Valid drafts are
+reused; regenerated drafts are checkpointed before verification. If a new draft
+is still invalid, verification is skipped and the record is explicitly flagged.
+
+Results are merged with untouched completed responses under
+`outputs/retry_4096/<original-batch-name>/results.json`, including copied images.
+Original files are never overwritten. Per-record effective token limits and
+retry provenance distinguish retained responses from replacements. Saved model
+revisions, dtype, attention settings and prompts are reused. Retry sessions log
+library versions and GPU details; numerical reproducibility across environments
+is not guaranteed.
+
+On Eden, from `~/charxiv`, first validate source files/images without a GPU:
+
+```bash
+.venv-eden/bin/python Experiments/eden/eden_retry_gemma.py --dry-run
+.venv-eden/bin/python Experiments/eden/eden_retry_qwen.py --dry-run
+sbatch Experiments/eden/retry_gemma.sbatch
+sbatch Experiments/eden/retry_qwen.sbatch
+```
+
+The supplied jobs request one GPU each, 11 hours of allocation, and a 10.5-hour
+internal budget. They include `--resume`: submitting the same job again resumes
+pending records and any saved draft. Each selected record gets one repair
+attempt per output directory; unsuccessful attempts remain flagged and are not
+automatically repeated indefinitely. `retry_complete_with_issues` means all
+selected attempts finished but some records remain invalid. A paused run is
+incomplete even though it contains all original records. Check `status` and
+`retry_run.remaining_invalid_records` before judging.
+
+`--sources FILE [FILE ...]` selects particular batches; `--limit 20` runs a pilot
+of at most 20 repair records per source. Keep sources, token limit and `--limit`
+unchanged when resuming. For a different limit or a full run after a pilot, use
+a separate `--output-root`. `--offline` and `--cache-dir` are also supported.
+Source files must contain all four strategy records for every sampled chart;
+missing records from interrupted generation should first be completed using
+the original generator's `--resume`.
+
+Based on recorded generation times and scaling selected calls to the full 4096
+token budget, both batches together take roughly 5.2 hours for Gemma and 21.9
+hours for Qwen. These are planning estimates, not guarantees: calls may stop
+early, model loading adds overhead, and runtime can change with context length.
+Qwen may require multiple 11-hour allocations.
+
 ### API judging
 
 Fill in the repository-root `.env` with your API keys and model IDs. For a fresh

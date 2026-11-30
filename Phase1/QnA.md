@@ -85,6 +85,42 @@ A: If we have access to underlying data tables, we will include a numerical vali
 ### Q: On the findings slide you report 3 of 14 correct answers flagged, but two of the three cases are Gemma, and Gemma had only 2 correct answers in total, so it is 2/2 for Gemma and 1/12 for Qwen. Does the "right answer, wrong reason" effect still show up for the stronger model? How do you interpret the performance of chain-of-thought strategy in this context?
 
 
-This was only a pilot with five charts, so we cannot draw strong conclusions. Based on first tests with state-of-the-art models, we observed very good quality of answers.
+A: This was only a pilot with five charts, so we cannot draw strong conclusions. Based on first tests with state-of-the-art models, we observed very good quality of answers.
+
+---
+
+### Q: With 200 responses split across 2 models and 4 strategies, and the error rate computed only on correct answers, you may have around 10–15 cases per condition. Is that enough to compare strategies, and how will you report uncertainty?
+
+A:
+---
 
 
+### Q: If one prompting strategy produces longer explanations, how will you compare it fairly with a strategy that makes only one or two factual claims?
+
+A:
+
+---
+
+### Q: Responses from different strategies look very different - chain-of-thought is long and step-by-step, direct is one or two sentences. When your four team members annotate the 200 responses, will they know which model and strategy produced each one? If not hidden, annotators may expect more errors in some strategies. Do you plan to blind the annotation, for example by shuffling responses and removing model/strategy names?
+
+A: 
+
+---
+
+
+### Q: You measure how many correct answers come with a flawed explanation. Will you also check how many wrong answers come with a flawed explanation, as a baseline? Without it, it's hard to say whether "right answer, wrong reason" is a special problem or just how often these models explain badly in general.
+
+A: 
+
+---
+
+### Q; Your proposal lists six prompting strategies but you compare only four. Why did you leave out program-of-thought, given that it could separate chart-reading errors from calculation errors?
+
+A:
+
+---
+
+
+### Q: What were the biggest obstacles you ran into so far, and how did you get around them?
+
+A:
