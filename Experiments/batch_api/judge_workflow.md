@@ -22,7 +22,7 @@ reference-correct responses with usable explanation assessments, how many retain
 at least one material contradicted or unsupported claim? Unknown assessments
 are excluded, with coverage reported separately; they are never counted as clean.
 
-Both providers use asynchronous Batch APIs. `prepare` is local; `submit` starts
+The OpenAI runner uses the asynchronous Batch API. `prepare` is local; `submit` starts
 paid work; `status` checks progress; `collect` downloads and validates outputs;
 `report` calculates statistics locally. Use a **new run directory** for v6.
 Existing runs retain their frozen schemas and results.
@@ -35,12 +35,10 @@ Existing runs retain their frozen schemas and results.
 | [judge_common.py](./judge_common.py) | Preparation, configuration, frozen protocols, human labels, statistics, reports |
 | [judge_policy.py](./judge_policy.py) | Acceptance thresholds, chart metadata and tolerance rules; numerical checks for detailed legacy inventories |
 | [openai_batch_judge.py](./openai_batch_judge.py) | OpenAI Responses API through Batch |
-| [google_ai_studio_judge.py](./google_ai_studio_judge.py) | Google AI Studio Gemini Batch through `google-genai` |
 | [judge_schema_legacy.py](./judge_schema_legacy.py) | Detailed claim-inventory schemas/validation for older runs and optional human annotations |
 | [annotation_rulebook.md](./annotation_rulebook.md) | Four annotation rules for humans, matching the v6 judge prompts |
 
-OpenAI uses strict JSON Schema Structured Outputs. Google requests
-`responseMimeType: application/json` with `responseJsonSchema`. Collection applies
+OpenAI uses strict JSON Schema Structured Outputs. Collection applies
 both JSON Schema validation and local semantic checks. Structured output does not
 establish that the judge's factual judgments are correct.
 
@@ -212,19 +210,15 @@ Run commands from the repository root in your Python environment:
 python -m pip install -r requirements-judge.txt
 ```
 
-Copy [.env.example](../../.env.example) to `.env` and fill in the needed provider:
+Copy [.env.example](../../.env.example) to `.env` and configure OpenAI:
 
 | Setting | Use |
 | --- | --- |
 | `OPENAI_API_KEY` | OpenAI authentication |
 | `OPENAI_MODEL_ID` | OpenAI judge; fallback in code is `gpt-6.2-sol` |
-| `GOOGLE_API_KEY` | Google AI Studio authentication |
-| `GEMINI_API_KEY` | Alternative Google key; `GOOGLE_API_KEY` takes precedence |
-| `GOOGLE_MODEL_ID` | Required Google model default unless supplied with `--model` |
 
 Shell variables override `.env`; `--model` overrides model settings. Values are
 loaded without variable interpolation. Keys are not put in manifests or requests.
-The selected Google model must support image input, schema output and Batch.
 
 Each positional input is a saved experiment JSON with `dataset`, `split` and
 `results`. Each result supplies `example_id`, `question`, `correct_answer` and
@@ -242,22 +236,7 @@ Preparation shuffles requests using the seed, not the chart selection.
 
 ## Run a development batch
 
-Always choose a directory that does not yet exist. The commands below create a
-new v6 run and do not reuse the earlier `gemini_batch_10` pilot.
-
-### Gemini / Google AI Studio
-
-```bash
-python Experiments/batch_api/google_ai_studio_judge.py prepare \
-  outputs/eden_gemma4_e4b/results.json \
-  --run outputs/judge/gemini_development_v6 --chart-limit 10
-python Experiments/batch_api/google_ai_studio_judge.py submit --run outputs/judge/gemini_development_v6
-python Experiments/batch_api/google_ai_studio_judge.py status --run outputs/judge/gemini_development_v6
-python Experiments/batch_api/google_ai_studio_judge.py collect --run outputs/judge/gemini_development_v6
-python Experiments/batch_api/google_ai_studio_judge.py report --run outputs/judge/gemini_development_v6
-```
-
-### OpenAI
+Always choose a directory that does not yet exist. The commands below create a new v6 run.
 
 ```bash
 python Experiments/batch_api/openai_batch_judge.py prepare \
@@ -281,20 +260,18 @@ run before completion, but its results are provisional.
 
 | Completion state | Next step |
 | --- | --- |
-| Gemini `JOB_STATE_PENDING` / `JOB_STATE_RUNNING` | Check again later |
-| Gemini `JOB_STATE_SUCCEEDED` | Collect, then report |
-| Gemini `JOB_STATE_FAILED` / `JOB_STATE_CANCELLED` / `JOB_STATE_EXPIRED` | Inspect snapshot; collect available results before retrying |
+| OpenAI `validating` / `in_progress` / `finalizing` | Check again later |
 | OpenAI `completed` | Collect, then report |
 | OpenAI `failed` / `cancelled` / `expired` | Inspect snapshot; collect available results before retrying |
 
 A successful batch is not a guarantee of valid judgments. Collection records
 `valid`, `invalid` and `missing` tasks, joins results by request ID/key, preserves
-raw downloads and retains usage from retrieved attempts. Gemini requires a single
-completed candidate with finish reason `STOP`; `MAX_TOKENS` output is invalid.
+raw downloads and retains usage from retrieved attempts. Incomplete API responses
+are recorded as invalid judgments.
 
 ## Commands and defaults
 
-Both runners expose the same command names:
+The OpenAI runner exposes these commands:
 
 | Command | Purpose | API access |
 | --- | --- | --- |
@@ -311,13 +288,13 @@ Both runners expose the same command names:
 | `prepare` option | Default / behavior |
 | --- | --- |
 | `--model` | Environment/default as above; frozen at preparation |
-| `--effort` | OpenAI: `medium`, choices `low`, `medium`, `high`; Google: `default`, additionally allowing those three levels |
+| `--effort` | `medium`, choices `low`, `medium`, `high` |
 | `--answer-tokens` | `2048` |
 | `--grounding-tokens` | `12000` |
 | `--repeat-fraction` | `0.05` |
 | `--seed` | `42` |
 | `--max-shard-mb` | `150`; parser accepts values greater than zero and at most `190` |
-| `--chart-limit` | No limit, subject to development's 25-chart maximum |
+| `--chart-limit` | Optional chart count; omit to include all eligible input charts |
 | `--stage` | `development`; alternatives `validation`, `evaluation` |
 | `--policy PATH` | Optional JSON; otherwise proposed defaults below |
 | `--chart-metadata PATH` | Optional human-checked chart types/source tables |
@@ -325,8 +302,7 @@ Both runners expose the same command names:
 | `--validated-run DIR` | Required for evaluation |
 | `--human-labels PATH` | Required for evaluation preparation |
 
-Google's `default` omits an explicit thinking configuration. Other Google effort
-values become `thinkingLevel`; OpenAI uses reasoning effort. Supported levels
+OpenAI uses reasoning effort. Supported levels
 depend on the selected model. **v6 has not changed effort or token defaults.**
 
 Token limits are hard ceilings including thinking, not graceful completion
@@ -335,8 +311,7 @@ thinking or eliminate truncation. Test effort/budget changes on development data
 and prepare a new run; do not edit frozen requests. The generator's own token
 limit is separate and is recorded when available.
 
-Shards contain at most 49,000 requests, with inline/base64 images. The Google
-runner also rejects individual request envelopes larger than its 19 MB guard.
+Shards contain at most 49,000 requests, with inline/base64 images.
 No public image hosting is needed. `report` and `validate` accept `--bootstrap`
 (default `2000`, minimum `100`) and `--seed` (default `42`).
 
@@ -359,13 +334,13 @@ The report includes agreement, precision, recall and F1. Human checking of claim
 counts and materiality remains necessary; valid JSON alone does not establish
 judge accuracy.
 
-**Current code restriction:** `development` is limited to 25 charts. A
+The `development` stage supports any number of input charts. A
 `validation` run needs `--exclude-run` pointing to development data; `evaluation`
 requires a passing held-out validation via `--validated-run` and `--human-labels`,
 with the same judge settings. Acceptance defaults live in
 [judge_policy.py](./judge_policy.py); `policy` exports them and `validate` checks
-them. These restrictions remain in the code even though this guide omits the
-extended study-design procedure.
+them. The stage records whether the judge has undergone held-out human validation;
+it does not impose a chart-count limit.
 
 ## Reading the results
 
@@ -427,11 +402,10 @@ python Experiments/batch_api/openai_batch_judge.py retry --run outputs/judge/ope
 python Experiments/batch_api/openai_batch_judge.py submit --run outputs/judge/openai_batch_10_v6
 ```
 
-Use the Google runner for a Google run. Retries preserve the frozen requests;
+Retries preserve the frozen requests;
 changing prompts, schema, effort or budgets requires a new run directory.
 If creation had an unknown outcome, use `attach` to reconcile the existing job
-before resubmitting. For Google's explicit `400 FAILED_PRECONDITION`, check the
-API-key project's billing/model/Batch access, fix prerequisites, then retry submit.
+before resubmitting.
 
 Usage includes internal thinking and all retrieved attempts, not just visible
 JSON. An optional cost estimate requires all three current Batch rates on

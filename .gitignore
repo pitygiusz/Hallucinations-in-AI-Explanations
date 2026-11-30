@@ -12,6 +12,8 @@ __pycache__/
 eden-*.out
 .vscode/
 
+outputs/judge/*/requests
+
 Phase2/*.aux
 Phase2/*.bbl
 Phase2/*.bcf

@@ -1,0 +1,32 @@
+{
+  "gemma": {
+    "charts": 250,
+    "charts_with_image_fallback": 31,
+    "complete_charts": 250,
+    "completed_rerun_records": 122,
+    "model": "google/gemma-4-E4B-it",
+    "pending_retries": 0,
+    "records": 1000,
+    "repair_outcomes": {
+      "repaired": 122
+    },
+    "technically_ready_final": 1000,
+    "technically_ready_including_draft": 1000
+  },
+  "qwen": {
+    "charts": 250,
+    "charts_with_image_fallback": 0,
+    "complete_charts": 105,
+    "completed_rerun_records": 390,
+    "model": "Qwen/Qwen3.5-9B",
+    "pending_retries": 190,
+    "records": 1000,
+    "repair_outcomes": {
+      "draft_failed": 51,
+      "repaired": 165,
+      "still_invalid": 174
+    },
+    "technically_ready_final": 586,
+    "technically_ready_including_draft": 585
+  }
+}

@@ -1,4 +1,4 @@
-"""Provider-independent preparation, human validation, and reporting."""
+"""Shared OpenAI judge preparation, human validation, and reporting."""
 from __future__ import annotations
 import argparse
 import copy
@@ -126,6 +126,8 @@ def materialize(requests: list[dict[str, Any]], attach_image: Any) -> Iterable[d
 
 
 def prepare(args: argparse.Namespace, *, provider: str, request_builder: Any, image_attacher: Any) -> None:
+    if provider != "openai":
+        raise ValueError("Only the OpenAI judge provider is supported.")
     run = args.run.resolve()
     if run.exists():
         raise FileExistsError(f"Use a new run directory: {run}")
@@ -267,8 +269,6 @@ def prepare(args: argparse.Namespace, *, provider: str, request_builder: Any, im
                     tasks.append({"custom_id": task_id, "response_id": record_id, "kind": kind, "repeat": repeat})
     if not records:
         raise ValueError("No responses found.")
-    if stage == "development" and len(included_charts) > 25:
-        raise ValueError("Development is limited to 25 charts. Use --chart-limit 25, validate the judge, then --stage evaluation.")
     chart_hashes: dict[str, str] = {}
     chart_questions: dict[str, str] = {}
     for record in records:
@@ -279,12 +279,12 @@ def prepare(args: argparse.Namespace, *, provider: str, request_builder: Any, im
             raise ValueError("Question mismatch for the same chart: matched comparisons require the same chart-question pair.")
         chart_questions[record["chart_id"]] = record["question"]
     random.Random(args.seed).shuffle(requests)
-    manifest = {"version": VERSION, "created_at": stamp(), "model": args.model, "provider": provider, "provider_config": {"api": "responses_batch" if provider == "openai" else "batch_generate_content"},
+    manifest = {"version": VERSION, "created_at": stamp(), "model": args.model, "provider": provider, "provider_config": {"api": "responses_batch"},
                 "stage": stage, "policy": policy, "excluded_chart_ids": sorted(excluded),
                 "excluded_image_sha256": sorted(excluded_images),
                 "validation_evidence": evidence,
                 "python_version": platform.python_version(),
-                "package_versions": {p: importlib.metadata.version(p) for p in (["openai"] if provider == "openai" else ["google-genai"]) + ["numpy", "jsonschema"]},
+                "package_versions": {p: importlib.metadata.version(p) for p in ["openai", "numpy", "jsonschema"]},
                 "effort": args.effort, "sources": sources, "seed": args.seed,
                 "repeat_fraction": args.repeat_fraction, "max_shard_mb": args.max_shard_mb,
                 "chart_limit": args.chart_limit,
@@ -824,11 +824,12 @@ def report(args: argparse.Namespace) -> None:
 
 
 def parse_args(provider: str) -> argparse.Namespace:
+    if provider != "openai":
+        raise ValueError("Only the OpenAI judge provider is supported.")
     load_environment()
-    model_variable = "OPENAI_MODEL_ID" if provider == "openai" else "GOOGLE_MODEL_ID"
-    default_model = os.environ.get(model_variable, "").strip() or ("gpt-6.2-sol" if provider == "openai" else None)
-    parser = argparse.ArgumentParser(description="Chart explanation judging: " +
-                                     ("OpenAI Batch" if provider == "openai" else "Google AI Studio"))
+    model_variable = "OPENAI_MODEL_ID"
+    default_model = os.environ.get(model_variable, "").strip() or "gpt-6.2-sol"
+    parser = argparse.ArgumentParser(description="Chart explanation judging: OpenAI Batch")
     commands = parser.add_subparsers(dest="command", required=True)
     p = commands.add_parser("policy", help="Export proposed acceptance/tolerance rules for review; no API usage.")
     p.add_argument("--output", type=Path, required=True)
@@ -836,7 +837,7 @@ def parse_args(provider: str) -> argparse.Namespace:
     p.add_argument("inputs", nargs="+", type=Path)
     p.add_argument("--run", type=Path, required=True)
     p.add_argument("--model", default=default_model, help=f"Overrides {model_variable} from the environment or .env.")
-    p.add_argument("--effort", choices=["low", "medium", "high"] if provider == "openai" else ["default", "low", "medium", "high"], default="medium" if provider == "openai" else "default")
+    p.add_argument("--effort", choices=["low", "medium", "high"], default="medium")
     p.add_argument("--answer-tokens", type=int, default=2048)
     p.add_argument("--grounding-tokens", type=int, default=12000)
     p.add_argument("--max-shard-mb", type=float, default=150)

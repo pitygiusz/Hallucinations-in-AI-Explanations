@@ -274,7 +274,7 @@ class JudgeTests(unittest.TestCase):
         self.assertEqual(sum(c["request_count"] for c in new_chunks), 1)
         self.assertEqual(judge.lines(self.run_dir / new_chunks[0]["path"])[0]["custom_id"], failed)
 
-    def test_policy_is_frozen_and_large_development_is_blocked(self):
+    def test_policy_is_frozen_and_large_development_is_allowed(self):
         manifest = self.prepare()
         manifest["policy"]["thresholds"]["recall"] = .1
         judge.save(self.run_dir / "manifest.json", manifest)
@@ -284,9 +284,10 @@ class JudgeTests(unittest.TestCase):
         source["results"] = [{**source["results"][0], "example_id": str(i)} for i in range(26)]
         judge.save(self.source, source)
         self.args.run = self.root / "large"
-        with self.assertRaisesRegex(ValueError, "limited to 25"):
-            openai.prepare(self.args)
-        self.assertFalse(self.args.run.exists())
+        openai.prepare(self.args)
+        large_manifest = judge.load_manifest(self.args.run)
+        self.assertEqual(large_manifest["stage"], "development")
+        self.assertEqual(len(judge.lines(self.args.run / "records.jsonl")), 26)
 
     def test_holdout_excludes_entire_charts_and_requires_development(self):
         self.args.chart_limit = 1
