@@ -375,12 +375,10 @@ Public ChartQA-X, ChartHal, and ChartInsighter images derive from published char
 No dataset is assumed to contain personal data, but provenance is not a substitute for inspection. The team will exclude any chart or accompanying text that reveals private or identifiable people, do not collect annotator demographics or free-text identity data, and store access-controlled annotation drafts outside the public repository until de-identification and final release checks are complete. Each retained package will name the source, version or commit, licence, and acquisition method. Model outputs are generated content and will be released only with the source identifier and model/configuration metadata.
 
 
-% The source refers to acl2015.bib, but the bibliography file was not supplied.
-% Supply that file with full bibliographic entries for every citation key.
-% Retain apalike, as used in the source; switch to acl if acl.bst is available
-% and the course requires that bibliography style.
+% Use the canonical bibliography file in the same directory as the report.
+% VS Code should run latexmk so pdflatex and bibtex execute in the required order.
 \bibliographystyle{apalike}
-\bibliography{acl2015_2}
+\bibliography{acl2015}
 
 \appendix
 \section{Contribution table}
