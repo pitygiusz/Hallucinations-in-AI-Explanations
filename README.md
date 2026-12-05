@@ -1,58 +1,240 @@
 # Hallucinations-in-AI-Explanations
 
-## Quick CharXiv run
+## Project introduction
 
-The starter pipeline samples 25 reasoning questions from the CharXiv **validation** split using seed `42`, sends each chart and question to a local vision-capable model through LM Studio, and writes the model response alongside the reference answer to JSON. The same seed and dataset ordering reproduce the same sample.
+**Right Answer, Wrong Reason** investigates whether AI models can give a correct
+answer while supporting it with an incorrect or unsupported explanation. We
+focus on chart-based question answering, where explanations can misread a
+series, invent a value or label, make an unsupported inference, or contain an
+arithmetic error. 
 
-### Setup on a cloned repository
+Our experiments use chart–question pairs from the CharXiv validation split and
+compare Gemma 4 E4B and Qwen 3.5 9B under four prompting strategies: direct,
+structured, chain-of-thought, and verification. Each model receives the same
+chart–question pairs across strategies. We assess the final answer, the
+explanation shown to the user, and any separately returned reasoning text.
+
+## Research goals
+
+1. **Detect unreliable explanations.** Develop a claim-level annotation protocol
+   and evaluate an automated judge against independent human annotations.
+2. **Measure “correct answer, flawed explanation.”** Estimate how often a correct
+   final answer is accompanied by material contradicted or unsupported claims,
+   reporting final explanations and returned reasoning separately.
+3. **Compare prompting strategies.** Test whether structured evidence, detailed
+   reasoning, or self-verification reduce errors, and whether extra reasoning
+   introduces additional unsupported claims. Also check whether responses follow
+   their assigned strategy instructions.
+4. **Understand error patterns and costs.** Examine error categories, chart types,
+   explanation length, corrections, truncation, and available token/time usage.
+5. **Make the comparison reproducible.** Preserve prompts, sampling seeds,
+   generation settings and source evidence, and report uncertainty clustered by
+   chart, including paired comparisons on questions both strategies answer correctly.
+
+## Planned outcomes and scope
+
+The intended deliverables are sets of chart explanations, a
+reproducible comparison of the four strategies, and an analysis of explanation
+errors and computational costs. 
+
+We evaluate the text models produce. Returned reasoning is not treated as
+evidence of how a model internally reaches its answer. We distinguish clear
+contradictions from insufficient evidence and do not assume that longer
+explanations or verification necessarily improve reliability. 
+
+## Repository layout
+
+| Location | Contents |
+| --- | --- |
+| [Experiments/local/](Experiments/local/) | LM Studio pipelines, local notebooks, and the chart-image exporter. |
+| [CUDA generation scripts](Experiments/eden/) | Standalone Gemma and Qwen generation scripts for CUDA. |
+| [Experiments/batch_api/](Experiments/batch_api/) | Judge schema, OpenAI Batch runner, workflow guide, and offline tests. |
+| [Phase1/](Phase1/) | Project brief, literature and dataset notes, requirements, feedback, and Q&A. |
+| [Phase2/](Phase2/) | Presentation PDFs, presentation scripts, and the pilot-analysis PDF. |
+| [rules/](rules/) | Course rules, assessment criteria, reproducibility checklist, and editorial guidance. |
+| [outputs/](outputs/) | Saved experiment JSON, chart images, and generated evaluation artifacts. |
+
+## Full pipeline run
+
+### Requirements
+
+Server with at least one CUDA-capable GPU with 32GB VRAM, 32 GB system RAM, and 60 GB free disk (tested on a cluster with NVIDIA RTX 6000 Blackwell SE 95GB).
+
+
+Set `OPENAI_API_KEY` and `OPENAI_MODEL_ID` in `.env` (see [.env.example](.env.example));
+add `HF_TOKEN` if model access requires it. Internet is needed; OpenAI judging is paid.
+
+### Install and run
+
+From the repository root, with your Python environment activated:
 
 ```bash
-git clone <repository-url>
-cd Hallucinations-in-AI-Explanations
+python -m pip install -r requirements-eden.txt -r requirements-judge.txt
+python Experiments/run_full_pipeline.py
+```
+
+Runs **download → Gemma/Qwen generation → OpenAI Batch judge → statistics**.
+
+Default settings: **25 shared charts × 4 strategies × 2 models**, 4096
+generation tokens. 
+
+Outputs: `outputs/full_pipeline/default/`, including `summary.json`.
+
+
+
+
+## Selected workflows
+
+
+
+Run the commands below from the repository root. 
+
+| Workflow | Dependencies | Additional requirements | Entry point |
+| --- | --- | --- | --- |
+| Local chart generation | [requirements.txt](requirements.txt) | A vision-capable model loaded in LM Studio and its local server running. | [run_charxiv_pipeline.py](Experiments/local/run_charxiv_pipeline.py) or [run_charxiv_prompt_strategies.py](Experiments/local/run_charxiv_prompt_strategies.py) |
+| CUDA generation | [CUDA requirements](requirements-eden.txt), which include the base requirements | A CUDA GPU for inference; Hugging Face access or a prepared shared cache. | [Gemma runner](Experiments/eden/eden_charxiv_gemma.py) or [Qwen runner](Experiments/eden/eden_charxiv_qwen.py) |
+| Batch judging and offline analysis | [requirements-judge.txt](requirements-judge.txt) | Saved result JSON and chart images; an OpenAI API key for network commands. | [OpenAI Batch](Experiments/batch_api/openai_batch_judge.py), using [judge_schema.py](Experiments/batch_api/judge_schema.py) |
+
+The judge dependencies are separate from the generation dependencies; install
+both requirement files if using both workflows in one environment. The notebooks
+need a Jupyter-capable environment with the generation dependencies installed.
+
+| Default | Local pipelines | CUDA scripts |
+| --- | --- | --- |
+| Dataset split | CharXiv `validation` | CharXiv `validation` |
+| Charts per model | 25 | 125|
+| Sampling seed | `42` | `20261117` |
+| Four-strategy output per model | 100 final responses / 125 generation calls | 500 final responses / 625 generation calls |
+
+All generation entry points accept `--n`, `--seed`, and `--output`. Local
+pipelines also accept `--model`; CUDA generation uses a separate script for each model.
+Matching the seed across different sampling procedures is not enough:
+the CUDA scripts exclude the development charts, while the local pipelines do
+not. Compare saved chart IDs and dataset revisions when matching runs.
+
+## Run instructions
+
+Run from the repository root. Create and activate an environment once:
+
+```bash
 python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
+```
+
+### Local generation with LM Studio
+
+Load a vision-capable model and start LM Studio's server at
+`http://localhost:1234`. The default model ID is `google/gemma-4-e4b`;
+change it with `--model` if needed.
+
+```bash
 python -m pip install -r requirements.txt
+python Experiments/local/run_charxiv_pipeline.py
+python Experiments/local/run_charxiv_prompt_strategies.py
 ```
 
-In LM Studio, load a vision-capable model and start its local server. The default settings use the LM Studio native endpoint `http://localhost:1234/api/v1/chat` and model id `google/gemma-4-e4b`; set the model id to the identifier shown in your LM Studio installation if it differs.
+The baseline writes `outputs/charxiv_lm_studio_answers.json`; the four-strategy
+run writes `outputs/prompt_strategies/charxiv_answers_v2.json`. Resume the latter
+with `--resume`, keeping the original settings. Use `--output` for separate runs.
+Notebook alternatives: [baseline](Experiments/local/charxiv_lm_studio_pipeline.ipynb)
+and [four strategies](Experiments/local/charxiv_prompt_strategies.ipynb).
 
-Run the pipeline from the repository root:
+### CUDA server generation
+
+On a server with an NVIDIA GPU and CUDA-enabled PyTorch, activate your Python
+environment and run from the repository root. No Slurm is required:
 
 ```bash
-python Phase1/run_charxiv_pipeline.py
+python -m pip install -r requirements-eden.txt
+python Experiments/eden/eden_charxiv_gemma.py --n 125 --max-new-tokens 4096
+python Experiments/eden/eden_charxiv_qwen.py --n 125 --max-new-tokens 4096
 ```
 
-By default, it writes `outputs/charxiv_lm_studio_answers.json` and copies each sampled chart into `outputs/images/`. Each JSON result stores its relative image path. 
+Run the commands sequentially when sharing one GPU. Both scripts save
+`outputs/<model-run>/results.json` and support `--resume`, `--max-new-tokens`,
+and pinned `--dataset-revision` / `--model-revision`. Match chart IDs, dataset
+revision, seed and generation settings when comparing runs. 
 
-The JSON records include the question, model answer, LM Studio reasoning item (when returned), CharXiv reference answer, saved image path, sample index, seed, model, and dataset split. It is initialized with an empty `results` list, then atomically updated after each completed chart; if a run is interrupted, completed records remain and `status` stays `in_progress`.
+To generate a fresh batch without repeating previously generated charts, add
+`--exclude-from` pointing to an earlier CUDA generation results JSON and choose a new output.
 
-### Notebook
+Truncated generations can be rerun with a larger token limit using the [Gemma repair script](Experiments/eden/eden_retry_gemma.py) or [Qwen repair script](Experiments/eden/eden_retry_qwen.py).
 
-Open [Experiments/charxiv_lm_studio_pipeline.ipynb](Experiments/charxiv_lm_studio_pipeline.ipynb). The notebook locates the project root from its working directory, imports the pipeline from `Experiments/`, and saves results to the root `outputs/` directory. Install the root [`requirements.txt`](requirements.txt) in the notebook kernel first.
+### Repair truncated Eden generations
 
-## Four prompt strategies
+Use [eden_retry_gemma.py](Experiments/eden/eden_retry_gemma.py) or
+[eden_retry_qwen.py](Experiments/eden/eden_retry_qwen.py). Both use the shared
+[eden_retry_common.py](Experiments/eden/eden_retry_common.py) and import their
+matching original generation script from the same directory. By default they
+repair both existing 125-chart batches with `--max-new-tokens 4096`.
 
-The separate experiment in [Experiments/charxiv_prompt_strategies.py](Experiments/charxiv_prompt_strategies.py) applies four strategies to **the same 25 seeded charts**. The system prompts are defined in that script and saved with the JSON output:
+Selection includes truncation, empty/missing final answers, parser failures,
+and damaged verification drafts. It does not judge factual correctness. Older
+Gemma drafts lack truncation metadata, so missing final answers or missing
+end-of-turn tokens conservatively trigger draft regeneration. Valid drafts are
+reused; regenerated drafts are checkpointed before verification. If a new draft
+is still invalid, verification is skipped and the record is explicitly flagged.
 
-| Strategy | Prompt behavior | LM Studio calls per chart |
-| --- | --- | ---: |
-| Direct | Brief explanation and final answer | 1 |
-| Structured | List relevant chart labels, values, and units before explaining | 1 |
-| Chain-of-thought | Explain chart-reading and calculation steps | 1 |
-| Verification | Draft an answer, then check it against the chart and revise | 2 |
+Results are merged with untouched completed responses under
+`outputs/retry_4096/<original-batch-name>/results.json`, including copied images.
+Original files are never overwritten. Per-record effective token limits and
+retry provenance distinguish retained responses from replacements. Saved model
+revisions, dtype, attention settings and prompts are reused. Retry sessions log
+library versions and GPU details; numerical reproducibility across environments
+is not guaranteed.
 
-With the defaults, this produces 100 result records and makes 125 LM Studio requests. Every record contains `prompt_strategy`, the system prompt, the same answer/reasoning/reference fields as the baseline, and a path to a chart copied under `outputs/prompt_strategies/images/`. The `outputs/` directory is ignored by Git.
-
-Run from the repository root after the setup above:
+On Eden, from `~/charxiv`, first validate source files/images without a GPU:
 
 ```bash
-python Phase1/run_charxiv_prompt_strategies.py
+.venv-eden/bin/python Experiments/eden/eden_retry_gemma.py --dry-run
+.venv-eden/bin/python Experiments/eden/eden_retry_qwen.py --dry-run
+sbatch Experiments/eden/retry_gemma.sbatch
+sbatch Experiments/eden/retry_qwen.sbatch
 ```
 
-The result is `outputs/prompt_strategies/charxiv_answers_v2.json`. The revised prompts ask the model to compare candidates over the same chart interval before abstaining; the earlier `charxiv_answers.json` run remains available. The JSON is atomically updated after each completed strategy. If a run stops, keep the same settings and resume it with:
+The supplied jobs request one GPU each, 11 hours of allocation, and a 10.5-hour
+internal budget. They include `--resume`: submitting the same job again resumes
+pending records and any saved draft. Each selected record gets one repair
+attempt per output directory; unsuccessful attempts remain flagged and are not
+automatically repeated indefinitely. `retry_complete_with_issues` means all
+selected attempts finished but some records remain invalid. A paused run is
+incomplete even though it contains all original records. Check `status` and
+`retry_run.remaining_invalid_records` before judging.
+
+`--sources FILE [FILE ...]` selects particular batches; `--limit 20` runs a pilot
+of at most 20 repair records per source. Keep sources, token limit and `--limit`
+unchanged when resuming. For a different limit or a full run after a pilot, use
+a separate `--output-root`. `--offline` and `--cache-dir` are also supported.
+Source files must contain all four strategy records for every sampled chart;
+missing records from interrupted generation should first be completed using
+the original generator's `--resume`.
+
+Based on recorded generation times and scaling selected calls to the full 4096
+token budget, both batches together take roughly 5.2 hours for Gemma and 21.9
+hours for Qwen. These are planning estimates, not guarantees: calls may stop
+early, model loading adds overhead, and runtime can change with context length.
+Qwen may require multiple 11-hour allocations.
+
+### API judging
+
+Fill in the repository-root `.env` with your API keys and model IDs. 
 
 ```bash
-python Phase1/run_charxiv_prompt_strategies.py --resume
+python -m pip install -r requirements-judge.txt
+python Experiments/batch_api/openai_batch_judge.py prepare \
+  outputs/eden_gemma4_e4b/results.json \
+  --run outputs/judge/openai_development_v6 --chart-limit 2
 ```
 
-The notebook [Experiments/charxiv_prompt_strategies.ipynb](Experiments/charxiv_prompt_strategies.ipynb) runs the same code with editable settings and a request progress bar. To evaluate another locally loaded model, pass its LM Studio model id with `--model` and use a different `--output` path.
+Preparation is local, `submit` sends paid Batch
+requests. The terminal can then be closed. Check `status` later, run `collect`
+when batches reach `completed`, then run `report`. Use a fresh run directory.
+See the [judge workflow](Experiments/batch_api/judge_workflow.md)
+for execution, human validation and evaluation.
+
+
+
+### Contribution
+
+This project was developed by Piotr Jurczyk, Krzysztof Krawiec, Jan Wyzrykowski and Tomasz Żochowski drung Natural Language Processing course at the Warsaw University of Technology. 
+

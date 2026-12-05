@@ -1,0 +1,50 @@
+{
+  "status": "TO_COLLECT",
+  "stage": "development",
+  "responses": 100,
+  "charts": 25,
+  "annotation_unit": "Distinct factual claim; response labels derived separately per text field.",
+  "class_balance": "Unknown until independent annotation; never assume balanced classes.",
+  "overlap": "Two independent annotators per response, followed by a separate adjudicated label.",
+  "assigned_annotators": null,
+  "annotation_deadline": null,
+  "annotation_release_license": null,
+  "source_rights": "Retain source provenance and verify chart redistribution rights separately.",
+  "policy": {
+    "primary_label": "final_explanation_unsupported",
+    "thresholds": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8
+    },
+    "min_validation_charts": 10,
+    "min_positive_responses": 10,
+    "min_negative_responses": 10,
+    "min_judge_coverage": 0.95,
+    "min_answer_accuracy": 0.95,
+    "min_human_overlap_fraction": 1.0,
+    "min_human_kappa": 0.6,
+    "min_conditional_charts": 10,
+    "fallback": "Use a smaller human-annotated analysis; revise on development data and validate on fresh charts.",
+    "numeric_tolerance": {
+      "rule": "half_smallest_readable_tick",
+      "absolute": 0.0,
+      "relative": 0.0,
+      "description": "For an approximate visual reading, allow half the smallest readable tick interval in axis space, including log axes. If ticks or resolution do not resolve the value, mark insufficient evidence and request review. Exact printed labels and verified tables use the declared absolute/relative tolerances, not a visual allowance."
+    }
+  },
+  "codebook": "judge_workflow.md",
+  "source_hashes": [
+    {
+      "path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/results.json",
+      "sha256": "fb95fd5c09c15d0c4726b0eb841409b2b56e83a703578305cfcd788d4e1f6a2e",
+      "dataset_revision": "f441eb632fc62f6f777830a0f47619e6e86459b0",
+      "generation": {
+        "do_sample": false,
+        "enable_thinking": true,
+        "max_new_tokens": 4096
+      },
+      "max_new_tokens": 4096
+    }
+  ]
+}

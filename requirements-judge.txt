@@ -1,0 +1,4 @@
+openai>=2.0,<3
+jsonschema>=4.20,<5
+numpy>=1.26,<3
+python-dotenv>=1.0,<2
