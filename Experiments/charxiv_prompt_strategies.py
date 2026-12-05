@@ -82,8 +82,10 @@ def _ask_lm_studio(
             {"type": "text", "content": user_text},
             {"type": "image", "data_url": image_data_url},
         ],
-        "temperature": 0,
+        "temperature": 0.8,
+        "repeat_penalty": 1.2,
         "reasoning": "on",
+        "max_output_tokens": 1024,
         "store": False,
     }
     response = session.post(api_url, json=payload, timeout=timeout)
@@ -116,8 +118,8 @@ def run_pipeline(
     split: str = "validation",
     model: str = base.DEFAULT_MODEL,
     api_url: str = base.DEFAULT_API_URL,
-    timeout: int = 300,
-    resume: bool = False,
+    timeout: int = 1200,
+    resume: bool = True,
 ) -> Path:
     """Run every sampled chart through four strategies and save one record per pair."""
     rows = base.load_reasoning_rows(dataset_id, split)
