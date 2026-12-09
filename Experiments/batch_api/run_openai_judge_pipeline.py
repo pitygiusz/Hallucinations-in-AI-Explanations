@@ -1,7 +1,7 @@
 """Prepare -> submit -> poll -> collect -> report, resuming the same OpenAI run.
 
-Default: 25 charts from consolidated Gemma, using .env configuration and the
-existing openai_gemma_combined_v6 run if present. Running this script submits
+Default: all charts from consolidated Gemma, using .env configuration and the
+openai_gemma_full_v6 run if present. Running this script submits
 paid requests for shards not yet submitted. --prepare-only is fully offline.
 No automatic paid retries are performed. Ctrl+C stops local monitoring only.
 """
@@ -21,7 +21,7 @@ from typing import Any, Iterator
 ROOT = Path(__file__).resolve().parents[2]
 RUNNER = Path(__file__).with_name("openai_batch_judge.py")
 DEFAULT_INPUT = ROOT / "outputs/consolidated/gemma/results.json"
-DEFAULT_RUN = ROOT / "outputs/judge/openai_gemma_combined_v6"
+DEFAULT_RUN = ROOT / "outputs/judge/openai_gemma_full_v6"
 TERMINAL = {"completed", "failed", "expired", "cancelled"}
 
 
@@ -43,7 +43,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("inputs", nargs="*", type=Path, default=[DEFAULT_INPUT])
     parser.add_argument("--run", type=Path, default=DEFAULT_RUN)
     parser.add_argument("--model", help="New run: overrides OPENAI_MODEL_ID. Existing run: must match its frozen model.")
-    parser.add_argument("--chart-limit", type=int, default=25)
+    parser.add_argument("--chart-limit", type=int, default=None,
+                        help="Optional chart limit. Default: every eligible chart in the inputs.")
     parser.add_argument("--stage", choices=["development", "validation", "evaluation"], default="development")
     parser.add_argument("--effort", choices=["low", "medium", "high"], default="medium")
     parser.add_argument("--answer-tokens", type=int, default=2048)
@@ -64,7 +65,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     args = parser.parse_args(argv)
     if not 1 <= args.poll_seconds <= 60 or args.max_wait_hours <= 0:
         parser.error("--poll-seconds must be 1..60 and --max-wait-hours must be positive.")
-    if args.chart_limit < 1 or args.bootstrap < 100:
+    if (args.chart_limit is not None and args.chart_limit < 1) or args.bootstrap < 100:
         parser.error("Use a positive chart limit and at least 100 bootstrap replicates.")
     if min(args.answer_tokens, args.grounding_tokens) < 1 or not 0 <= args.repeat_fraction <= 1 or not 0 < args.max_shard_mb <= 190:
         parser.error("Invalid token limit, repeat fraction, or shard size.")
@@ -157,8 +158,10 @@ def workflow(args: argparse.Namespace) -> int:
             execute("prepare", args.run, prepare_options(args))
         manifest = read(manifest_path)
         check_resume(args, manifest)
+        records = [json.loads(line) for line in (args.run / "records.jsonl").read_text().splitlines() if line.strip()]
         print(f"Frozen model: {manifest['model']}; stage: {manifest['stage']}; "
-              f"charts limit: {manifest['chart_limit']}; requests: {len(manifest['tasks'])}", flush=True)
+              f"charts: {len({r['chart_id'] for r in records})}; responses: {len(records)}; "
+              f"chart limit: {manifest['chart_limit'] or 'all'}; requests: {len(manifest['tasks'])}", flush=True)
         if args.prepare_only:
             print("Local preparation/check complete. No API requests sent.", flush=True)
             return 0

@@ -2062,7 +2062,99 @@
       "request_count": 254,
       "file_id": "file-Lhu1Pm2q2PBwdQcLBizdgL",
       "batch_id": "batch_6b0e96d43244819083e5a22f0e4e8471",
-      "submission_started": "2026-12-01T09:43:47.213135+00:00"
+      "submission_started": "2026-12-01T09:43:47.213135+00:00",
+      "status": "completed",
+      "batch_snapshot": {
+        "id": "batch_6b0e96d43244819083e5a22f0e4e8471",
+        "completion_window": "24h",
+        "created_at": 1796118228,
+        "endpoint": "/v1/responses",
+        "input_file_id": "file-Lhu1Pm2q2PBwdQcLBizdgL",
+        "object": "batch",
+        "status": "completed",
+        "cancelled_at": null,
+        "cancelling_at": null,
+        "completed_at": 1796162091,
+        "error_file_id": "file-Use71JCwsc2cEYzyds9DXG",
+        "errors": null,
+        "expired_at": null,
+        "expires_at": 1796204628,
+        "failed_at": null,
+        "finalizing_at": 1796162081,
+        "in_progress_at": 1796118292,
+        "metadata": {
+          "protocol": "charxiv-judge-v6",
+          "chunk_sha256": "8d80ee72261b22a2fa40316aeca5f3862eec3ad89540d3f08eee1fe9f936484c"
+        },
+        "model": "gpt-6-luna",
+        "output_file_id": "file-KzST2Rr6zp26P9TkekA7e3",
+        "request_counts": {
+          "completed": 249,
+          "failed": 5,
+          "total": 254
+        },
+        "usage": {
+          "input_tokens": 443486,
+          "input_tokens_details": {
+            "cached_tokens": 18196
+          },
+          "output_tokens": 445701,
+          "output_tokens_details": {
+            "reasoning_tokens": 424534
+          },
+          "total_tokens": 889187
+        }
+      }
+    },
+    {
+      "path": "requests/retry-1-0000.jsonl",
+      "sha256": "a9c83dcd7d26f1b338c60045420b61b649ef45fb8235c3aed0465c4bd8db20bd",
+      "request_count": 5,
+      "file_id": "file-EZdMT7QQ63xVb8SuEVw5s3",
+      "batch_id": "batch_6b0fc932c21481909483f1e28021a434",
+      "submission_started": "2026-12-02T07:30:58.604432+00:00",
+      "status": "completed",
+      "batch_snapshot": {
+        "id": "batch_6b0fc932c21481909483f1e28021a434",
+        "completion_window": "24h",
+        "created_at": 1796196658,
+        "endpoint": "/v1/responses",
+        "input_file_id": "file-EZdMT7QQ63xVb8SuEVw5s3",
+        "object": "batch",
+        "status": "completed",
+        "cancelled_at": null,
+        "cancelling_at": null,
+        "completed_at": 1796264191,
+        "error_file_id": null,
+        "errors": null,
+        "expired_at": null,
+        "expires_at": 1796283058,
+        "failed_at": null,
+        "finalizing_at": 1796264190,
+        "in_progress_at": 1796196659,
+        "metadata": {
+          "protocol": "charxiv-judge-v6",
+          "chunk_sha256": "a9c83dcd7d26f1b338c60045420b61b649ef45fb8235c3aed0465c4bd8db20bd"
+        },
+        "model": "gpt-6-luna",
+        "output_file_id": "file-BuXyzCuNQV7PZ8CpU5ztzX",
+        "request_counts": {
+          "completed": 5,
+          "failed": 0,
+          "total": 5
+        },
+        "usage": {
+          "input_tokens": 9661,
+          "input_tokens_details": {
+            "cached_tokens": 0
+          },
+          "output_tokens": 9272,
+          "output_tokens_details": {
+            "reasoning_tokens": 8805
+          },
+          "total_tokens": 18933
+        }
+      }
     }
   ],
   "initial_requests": [

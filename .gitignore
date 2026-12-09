@@ -2,6 +2,7 @@
 /outputs/**/images
 /outputs/images/
 /outputs/judge/*/human_images
+/outputs/judge/*/responses_retry
 .env
 .env.*
 !.env.example
@@ -11,6 +12,9 @@ __pycache__/
 .venv-eden/
 eden-*.out
 .vscode/
+
+Phase2/gemma_case_images/*
+Phase2/paired_case_images/*
 
 outputs/judge/*/requests
 

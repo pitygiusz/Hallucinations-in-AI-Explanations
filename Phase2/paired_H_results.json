@@ -1,0 +1,62 @@
+[
+  {
+    "model": "Gemma",
+    "strategy": "structured",
+    "difference_pp": 9.333333333333334,
+    "ci95_pp": [
+      -1.3333333333333335,
+      20.0
+    ],
+    "shared_correct_charts": 75
+  },
+  {
+    "model": "Gemma",
+    "strategy": "chain_of_thought",
+    "difference_pp": 14.705882352941178,
+    "ci95_pp": [
+      1.4705882352941175,
+      29.411764705882355
+    ],
+    "shared_correct_charts": 68
+  },
+  {
+    "model": "Gemma",
+    "strategy": "verification",
+    "difference_pp": 1.3333333333333335,
+    "ci95_pp": [
+      -8.0,
+      12.0
+    ],
+    "shared_correct_charts": 75
+  },
+  {
+    "model": "Qwen",
+    "strategy": "structured",
+    "difference_pp": 0.7692307692307693,
+    "ci95_pp": [
+      -7.6923076923076925,
+      9.230769230769232
+    ],
+    "shared_correct_charts": 130
+  },
+  {
+    "model": "Qwen",
+    "strategy": "chain_of_thought",
+    "difference_pp": 5.64516129032258,
+    "ci95_pp": [
+      -3.225806451612903,
+      14.516129032258066
+    ],
+    "shared_correct_charts": 124
+  },
+  {
+    "model": "Qwen",
+    "strategy": "verification",
+    "difference_pp": 3.076923076923077,
+    "ci95_pp": [
+      -5.384615384615385,
+      11.538461538461538
+    ],
+    "shared_correct_charts": 130
+  }
+]

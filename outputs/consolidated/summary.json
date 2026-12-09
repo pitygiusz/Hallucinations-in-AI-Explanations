@@ -16,17 +16,17 @@
   "qwen": {
     "charts": 250,
     "charts_with_image_fallback": 0,
-    "complete_charts": 105,
-    "completed_rerun_records": 390,
+    "complete_charts": 129,
+    "completed_rerun_records": 580,
     "model": "Qwen/Qwen3.5-9B",
-    "pending_retries": 190,
+    "pending_retries": 0,
     "records": 1000,
     "repair_outcomes": {
-      "draft_failed": 51,
-      "repaired": 165,
-      "still_invalid": 174
+      "draft_failed": 68,
+      "repaired": 263,
+      "still_invalid": 249
     },
-    "technically_ready_final": 586,
-    "technically_ready_including_draft": 585
+    "technically_ready_final": 683,
+    "technically_ready_including_draft": 683
   }
 }

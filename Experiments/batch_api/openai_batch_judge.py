@@ -19,6 +19,8 @@ TERMINAL = {"completed", "failed", "expired", "cancelled"}
 
 def load_manifest(run: Path) -> dict[str, Any]:
     manifest = shared.load_manifest(run)
+    if manifest.get("consolidation", {}).get("read_only_export"):
+        raise ValueError("Consolidated judge outputs are read-only. Collect/retry in the source run, then refresh the export.")
     if manifest.get("provider", "openai") != "openai":
         raise ValueError("This run belongs to another provider; use its runner.")
     return manifest
@@ -106,6 +108,49 @@ def status(args: argparse.Namespace) -> None:
     save(args.run / "manifest.json", manifest)
 
 
+def response_outcome(item: dict[str, Any], task: dict[str, Any], record: dict[str, Any],
+                     schemas: dict[str, Any], batch_id: str | None) -> dict[str, Any]:
+    """Validate the same Responses payload for Batch and synchronous repairs."""
+    from jsonschema import ValidationError
+    body = (item.get("response") or {}).get("body") or {}
+    outcome = {"custom_id": task["custom_id"], "status": "invalid", "batch_id": batch_id,
+               "usage": body.get("usage") or {}, "returned_model": body.get("model")}
+    try:
+        if item.get("error") or (item.get("response") or {}).get("status_code") != 200:
+            raise ValueError(str(item.get("error") or body.get("error") or "HTTP error"))
+        if body.get("status") != "completed":
+            raise ValueError(f"Incomplete API response: {body.get('incomplete_details')}")
+        parts = [part for output in body.get("output", []) if output.get("type") == "message"
+                 for part in output.get("content", [])]
+        if any(part.get("type") == "refusal" for part in parts):
+            raise ValueError("Judge refused.")
+        judgment = json.loads("".join(p["text"] for p in parts if p.get("type") == "output_text"))
+        validate_judgment(task["kind"], judgment, record, schemas)
+        outcome.update(status="valid", judgment=judgment)
+    except (ValueError, KeyError, TypeError, ValidationError) as error:
+        outcome["error"] = str(error)
+    return outcome
+
+
+def merge_direct(run: Path, manifest: dict[str, Any], records: dict[str, Any],
+                 outcomes: dict[str, Any], usage: list[dict[str, Any]]) -> None:
+    """Replay saved synchronous repairs, including their separately tracked usage."""
+    tasks = {t["custom_id"]: t for t in manifest["tasks"]}
+    usage[:] = [u for u in usage if u.get("transport") != "responses_api"]
+    for path in sorted((run / "responses_retry").glob("*.response.json")):
+        item = shared.read(path)
+        if item["protocol_hash"] != manifest["protocol_sha256"]:
+            raise ValueError(f"Repair belongs to another protocol: {path}")
+        task = tasks[item["custom_id"]]
+        outcome = response_outcome(item, task, records[task["response_id"]], manifest["schemas"], None)
+        outcome.update(transport="responses_api", response_id=item["response"]["body"].get("id"),
+                       raw_path=str(path.relative_to(run)))
+        usage.append({k: outcome[k] for k in ["custom_id", "batch_id", "usage", "returned_model",
+                                             "transport", "response_id", "raw_path"]})
+        if outcomes.get(task["custom_id"], {}).get("status") != "valid":
+            outcomes[task["custom_id"]] = outcome
+
+
 def collect(args: argparse.Namespace) -> None:
     run = args.run
     manifest = load_manifest(run)
@@ -136,32 +181,12 @@ def collect(args: argparse.Namespace) -> None:
                 usage = body.get("usage") or {}
                 all_usage.append({"custom_id": task_id, "batch_id": batch.id, "usage": usage,
                                   "returned_model": body.get("model")})
-                outcome = {"custom_id": task_id, "status": "invalid", "batch_id": batch.id,
-                           "usage": usage, "returned_model": body.get("model")}
-                try:
-                    if item.get("error") or (item.get("response") or {}).get("status_code") != 200:
-                        raise ValueError(str(item.get("error") or body.get("error") or "HTTP error"))
-                    if body.get("status") != "completed":
-                        raise ValueError(f"Incomplete API response: {body.get('incomplete_details')}")
-                    parts = [part for output in body.get("output", []) if output.get("type") == "message"
-                             for part in output.get("content", [])]
-                    if any(part.get("type") == "refusal" for part in parts):
-                        raise ValueError("Judge refused.")
-                    judgment = json.loads("".join(part["text"] for part in parts if part.get("type") == "output_text"))
-                    validate_judgment(task["kind"], judgment, records[task["response_id"]], manifest["schemas"])
-                    outcome.update(status="valid", judgment=judgment)
-                except (ValueError, KeyError, TypeError) as error:
-                    outcome["error"] = str(error)
-                except Exception as error:
-                    # jsonschema.ValidationError must become an explicit invalid judgment.
-                    from jsonschema import ValidationError
-                    if not isinstance(error, ValidationError):
-                        raise
-                    outcome["error"] = str(error)
+                outcome = response_outcome(item, task, records[task["response_id"]], manifest["schemas"], batch.id)
                 if outcomes.get(task_id, {}).get("status") != "valid":
                     outcomes[task_id] = outcome
     for task_id in tasks:
         outcomes.setdefault(task_id, {"custom_id": task_id, "status": "missing"})
+    merge_direct(run, manifest, records, outcomes, all_usage)
     save(run / "manifest.json", manifest)
     jsonl(run / "judgments.jsonl", list(outcomes.values()))
     jsonl(run / "usage.jsonl", all_usage)

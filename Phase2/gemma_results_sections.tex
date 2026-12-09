@@ -1,0 +1,432 @@
+% Combined available Gemma assessments from both judge runs. No new API calls.
+\subsection{Main results}
+\label{sec:gemma-main-results}
+
+\paragraph{Available evaluation results.}
+The combined Gemma analysis currently contains 663 valid judge
+assessments covering 396 response records from 201 distinct
+CharXiv chart--question pairs.
+These include 269 final-answer assessments and 249 final-grounding
+assessments, in addition to draft assessments and repeated requests.
+Answer correctness is resolved for 268 responses and explanation
+grounding for 248 responses.
+Results from both runs are joined by response identity before metrics
+are recomputed; percentages are not averaged across runs.
+Every rate uses its own eligible denominator.
+The underlying generated corpus remains 1,000 responses for 250 charts.
+These are the assessments available at the current download snapshot,
+not a random subsample defined by completion order.
+
+\paragraph{Answer correctness and explanation support.}
+Overall reference-answer accuracy is 104/268 (38.8\%; chart-bootstrap
+95\% CI: 30.9--47.0\%).
+At least one material error is assigned to 198/248 final explanations
+(79.8\%; CI: 73.0--86.0\%) and 213/248 returned reasoning fields
+(85.9\%; CI: 80.0--91.4\%).
+The response-level error label includes retained contradictions and
+claims insufficiently supported by chart evidence.
+The primary conditional metric is
+\[
+H=\frac{30}{42}=71.4\%
+\quad\text{(95\% CI: 50.0--88.9\%).}
+\]
+Its eligible responses derive from 19 charts: the final answer
+matches the reference and the explanation has a resolved grounding label.
+The joint correct-answer/material-error event occurs in 30/122 jointly
+resolved responses (24.6\%).
+Among reference-incorrect answers, 70/80 (87.5\%) have material
+explanation errors, providing a baseline alongside the correct-answer rate.
+Table~\ref{tab:gemma-judge-main} reports the corresponding strategy counts.
+All quality labels remain automatic and have not undergone independent
+human validation.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\hline
+Strategy & Accuracy & Expl. error & $H$ \\
+\hline
+Direct & 27/62 & 51/63 & 8/10 \\
+Structured & 24/78 & 50/62 & 7/9 \\
+CoT & 23/62 & 49/61 & 7/11 \\
+Verification & 30/66 & 48/62 & 8/12 \\
+\hline
+All & 104/268 & 198/248 & 30/42 \\
+\hline
+\end{tabular}
+\caption{Combined available Gemma judgments. Each cell reports a positive
+count over its eligible denominator. Explanation error means a retained
+material error; $H$ additionally conditions on reference-correct answers.}
+\label{tab:gemma-judge-main}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1.35cm,y=0.028cm,font=\scriptsize]
+\foreach \y in {0,25,50,75,100} {
+  \draw[gray!25] (-0.5,\y) -- (3.5,\y);
+  \node[anchor=east] at (-0.55,\y) {\y};
+}
+\foreach \x/\v/\lo/\hi/\lab in {0/80.000/50.000/100.000/Direct,1/77.778/50.000/100.000/Struct.,2/63.636/33.333/90.909/CoT,3/66.667/37.500/91.667/Verif.} {
+  \fill[blue!45] (\x-0.25,0) rectangle (\x+0.25,\v);
+  \draw[thick] (\x,\lo) -- (\x,\hi);
+  \draw (\x-0.08,\lo) -- (\x+0.08,\lo);
+  \draw (\x-0.08,\hi) -- (\x+0.08,\hi);
+  \node[anchor=north] at (\x,-3) {\lab};
+}
+\node[rotate=90] at (-1.0,50) {$H$ (\%)};
+\end{tikzpicture}
+\caption{Conditional material-explanation-error rates with 95\%
+chart-bootstrap intervals. Marginal successful-chart sets differ
+between strategies; matched comparisons are analysed separately.}
+\label{fig:gemma-conditional-errors}
+\end{figure}
+
+\paragraph{Claim density.}
+Resolved final explanations contain 2,437 retained factual
+claims with 965 material errors.
+The macro mean of response-level material-error fractions is
+37.1\%, whereas the pooled claim fraction is 39.6\%.
+Returned reasoning contains 6,181 total claims, of which
+26 were explicitly corrected, leaving 6,155
+retained claims with 2,423 material errors.
+Its macro and pooled fractions are 32.3\% and 39.4\%,
+respectively.
+Macro and pooled rates use different weighting schemes and should not
+be interchanged.
+Table~\ref{tab:gemma-claim-density} reports claim density by strategy.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrr}
+\hline
+Strategy & Mean claims & Macro error (\%) \\
+\hline
+Direct & 6.56 & 40.1 \\
+Structured & 10.35 & 33.1 \\
+CoT & 13.89 & 34.6 \\
+Verification & 8.63 & 40.5 \\
+\hline
+\end{tabular}
+\caption{Final-explanation claim density on available resolved assessments.
+Macro error averages material errors divided by retained claims within
+responses. Verification describes the checking response.}
+\label{tab:gemma-claim-density}
+\end{table}
+
+\paragraph{Prompt-strategy adherence.}
+The judge assessed whether each response followed the saved prompt's
+observable requirements, independently of answer correctness and grounding.
+Overall adherence was 197/252 (78.2\%).
+Verification had the highest observed rate (86.0\%) and structured
+prompting the lowest (71.8\%; Table~\ref{tab:gemma-adherence}).
+These are descriptive rates: required formatting or steps can be followed
+while factual claims remain wrong, and compliance does not demonstrate
+that internal verification occurred.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrr}
+\hline
+Strategy & Followed & Not followed & Rate (\%) \\
+\hline
+Direct & 44 & 14 & 75.9 \\
+Structured & 56 & 22 & 71.8 \\
+CoT & 48 & 11 & 81.4 \\
+Verification & 49 & 8 & 86.0 \\
+\hline
+All & 197 & 55 & 78.2 \\
+\hline
+\end{tabular}
+\caption{Automatic assessment of observable prompt adherence.
+Rates use resolved adherence judgments only; unassessable cases are
+excluded rather than counted as violations.}
+\label{tab:gemma-adherence}
+\end{table}
+
+\paragraph{Generation efficiency and judge usage.}
+For the full 250-chart generation corpus, median strategy runtimes
+remain 25.89\,s (direct), 27.24\,s (structured), 38.68\,s (CoT) and
+56.30\,s (verification).
+Verification includes draft generation and checking, with reconstructed
+elapsed components for reused drafts.
+Original recorded strategy time sums to 10.65 hours; selected repairs
+add 2.16 recorded hours for 122 responses.
+These generation totals refer to the full corpus and exclude queueing
+and model loading.
+At least 1,173,906 historical output tokens are recorded; most original
+verification drafts lack exact token measurements.
+Peak allocated GPU memory was not logged.
+
+Combined downloaded judge usage totals 2,187,061 tokens
+(Table~\ref{tab:gemma-judge-usage}).
+Recorded elapsed times for completed batches are 12.18\,h and 0.70\,h;
+they include remote queueing and execution and are not additive estimates
+of parallel inference latency.
+No invoice or token tariff was saved, so USD cost is not reported.
+Given batch prices $p_i,p_c,p_o$ in USD per million uncached input,
+cached input and output tokens, the recorded usage would cost
+\[
+C=\frac{1041163p_i+73384p_c+1072514p_o}{10^6}.
+\]
+Judge precision, recall and F1 against human labels remain unmeasured.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lr}
+\hline
+Judge usage & Tokens \\
+\hline
+Input & 1,114,547 \\
+\quad Cached subset & 73,384 \\
+Output & 1,072,514 \\
+\quad Reasoning subset & 1,018,055 \\
+Input + output & 2,187,061 \\
+\hline
+\end{tabular}
+\caption{Cumulative recorded judge usage from both runs, including draft
+assessments, repeats and returned retry usage. Cached input and reasoning
+output are subsets, not additional tokens.}
+\label{tab:gemma-judge-usage}
+\end{table}
+
+\subsection{Ablation studies}
+\label{sec:gemma-ablations}
+
+The available evidence supports matched prompting comparisons and a
+within-verification stage comparison, rather than a complete set of
+randomized, compute-matched component ablations.
+Each contrast uses chart--question pairs with the required assessments
+available under both strategies.
+
+\paragraph{Prompting contrasts.}
+Table~\ref{tab:gemma-paired-accuracy} reports paired accuracy differences
+against direct prompting. Each interval includes zero, so the current
+snapshot does not establish a clear accuracy advantage.
+Marginal conditional $H$ values must not be interpreted by subtraction:
+each strategy can answer a different set of questions correctly.
+Conditional paired analyses therefore require both strategies to answer
+the same question correctly and both grounding labels to be resolved;
+currently these contrasts use 5--7 charts.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lrrr}
+\hline
+Comparison & $\Delta$ (pp) & 95\% CI & Pairs \\
+\hline
+Structured minus Direct & -9.1 & [-21.2, 3.0] & 33 \\
+CoT minus Direct & +2.9 & [-11.8, 17.6] & 34 \\
+Verification minus Direct & +3.2 & [-9.7, 16.1] & 31 \\
+\hline
+\end{tabular}
+\caption{Paired reference-accuracy differences relative to direct prompting.
+Intervals use matched-chart bootstrap resampling.}
+\label{tab:gemma-paired-accuracy}
+\end{table}
+
+\paragraph{Draft versus checked response.}
+There are 29 verification responses with both draft and final
+answer assessments available.
+Draft accuracy is 12/29 and checked accuracy is 12/29.
+The checker corrects one incorrect draft and changes one correct draft
+to an incorrect answer, giving no net accuracy gain in these pairs.
+Table~\ref{tab:gemma-verification-transitions} reports the available
+transitions, with separate eligible denominators.
+Three initially error-free explanations acquire material-error labels,
+while no initially flawed explanation becomes error-free.
+The comparison is not a randomized removal of a single mechanism:
+checking changes the prompt and adds computation, and labels remain
+unvalidated automatic assessments.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lr}
+\hline
+Draft $\rightarrow$ checked outcome & Count \\
+\hline
+Incorrect $\rightarrow$ correct answer & 1/17 \\
+Correct $\rightarrow$ incorrect answer & 1/12 \\
+Flawed $\rightarrow$ error-free explanation & 0/24 \\
+Error-free $\rightarrow$ flawed explanation & 3/7 \\
+\hline
+\end{tabular}
+\caption{Available within-verification transitions. Each denominator
+includes paired assessments eligible for that particular transition.}
+\label{tab:gemma-verification-transitions}
+\end{table}
+
+\paragraph{Sensitivity checks.}
+The notebook additionally compares complete four-strategy chart groups,
+original versus repaired responses, sampling batches and explanation-length
+bins, with all counts recalculated from the combined records.
+These are descriptive checks: repairs were selected for technical
+failure, batches contain different charts, and length is confounded
+with strategy and difficulty.
+All available judged generations are untruncated, so removing truncated
+outputs does not create a distinct sensitivity experiment.
+Thinking mode, numerical tolerance, precision and independent source-table
+verification have not been independently ablated.
+
+\section{Uncertainty of results}
+\label{sec:gemma-uncertainty}
+
+There were no three independent full-generation repetitions.
+Each chart--strategy cell was generated deterministically, with selective
+technical reruns; the two generation batches contain different charts
+and are not repeated executions of the same experiment.
+We instead report percentile 95\% intervals from 2,000 chart-clustered
+bootstrap replicates with seed 42, keeping the available strategy
+responses of a chart together.
+These intervals reflect variation within the currently assessed chart
+pool, not repeated-run variability or random selection by completion order.
+
+The primary estimate $H=71.4\%$ has a 50.0--88.9\% interval and
+19 contributing charts.
+Matched conditional comparisons use 5--7 charts and
+remain less stable than the full answer-accuracy analysis.
+Intervals touching zero do not establish a directional advantage;
+zero observed discordances and a $[0,0]$ bootstrap interval in a small
+subset do not prove population equivalence.
+Comparisons are exploratory and not adjusted for multiplicity.
+
+Among 5 currently paired repeated grounding assessments,
+4 agree on the final-explanation binary material-error label
+(80.0\%).
+Claim inventories and error counts also vary between repetitions.
+This measures repeatability, not correctness against independent truth;
+it cannot supply human precision, recall or F1.
+Human calibration and agreement remain outstanding requirements from
+the Phase 1 feedback.
+
+\section{Error analysis}
+\label{sec:gemma-error-analysis}
+
+\paragraph{Automatic taxonomy.}
+Table~\ref{tab:gemma-error-categories} combines available labels across
+both runs. Chart-reading errors remain prominent.
+Categories overlap within a response and therefore must not be summed
+as mutually exclusive counts.
+Final explanations and returned reasoning are assessed separately;
+one field does not repair errors in the other.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrr}
+\hline
+Material-error category & Explanation & Reasoning \\
+\hline
+Chart reading & 193/248 & 210/248 \\
+Invented information & 18/248 & 25/248 \\
+Unsupported inference & 21/248 & 42/248 \\
+Calculation & 4/248 & 8/248 \\
+\hline
+\end{tabular}
+\caption{Responses assigned each automatic material-error category,
+with the corresponding resolved denominators. Categories overlap.}
+\label{tab:gemma-error-categories}
+\end{table}
+
+\paragraph{Qualitative examples.}
+Appendix~\ref{sec:gemma-error-examples} presents 20 inspectable cases,
+including all eight reference-correct answers with faulty reasoning
+selected in the notebook and 12 contrasting reference disagreements.
+Each case includes the question, chart, prompting strategy, automatic
+correctness and adherence labels, and exact reasoning excerpts with
+inspection and chart-evidence notes.
+These illustrative inspections are not independent human annotations;
+reference ambiguities and possible judge errors remain explicitly flagged.
+
+\section{Discussion}
+\label{sec:gemma-discussion}
+
+The combined available results exhibit the project's target phenomenon:
+reference-answer agreement and factual support of explanations can diverge.
+Among jointly assessed reference-correct responses, 30/42 have a
+material explanation-error label; the wrong-answer baseline is 70/80.
+Explanation errors are therefore common in both answer groups, not
+exclusive to correct answers.
+As emphasized by the explanation-faithfulness literature~\cite{turpin2023unfaithful},
+observable generated reasoning should not be equated with internal
+causal reasoning. Our analysis audits generated text against chart evidence.
+
+The paired accuracy intervals do not establish a reliable benefit from
+more elaborate prompting in the current snapshot.
+Response-level errors and claim-normalized errors answer different
+questions: longer explanations expose more factual assertions and more
+opportunities for error, which motivates reporting both quantities.
+Same-model verification yields no net reference-accuracy gain in the
+available draft/final pairs and adds three explanation-error labels.
+Our fixed chart-based checking prompt differs from independent checking
+procedures such as Chain-of-Verification~\cite{dhuliawala2024cove}, so this
+is not a direct replication or refutation of that method.
+Shared visual misinterpretation is plausible in some inspected cases,
+but no internal causal mechanism is established.
+
+Published CharXiv, ChartHal and FaithChart findings motivate separate
+answer and grounding evaluation, but their models, samples and metrics
+are not directly comparable with these automatic development results.
+The contribution at this stage is a reproducible comparison of four
+prompting approaches, transparent denominators, chart-paired uncertainty,
+claim aggregates and inspectable error evidence, rather than a validated
+population hallucination estimate.
+
+\section{Limitations}
+\label{sec:gemma-limitations}
+
+\begin{itemize}[noitemsep]
+\item \textbf{Evaluator validity.} Independent human labels are unavailable;
+judge precision, recall, F1 and inter-annotator agreement are unmeasured.
+The Phase 1 validation requirement remains outstanding.
+\item \textbf{Available-results snapshot.} The analysis covers 396
+responses across 201 charts with at least one valid final assessment.
+Metrics use their own eligible subsets, and completion order is not random;
+the current snapshot must not be presented as complete evaluation of all
+1,000 generated responses.
+\item \textbf{Reference and chart ambiguity.} Inspected examples contain
+candidate reference inconsistencies, tolerance issues and possible judge
+misses. Reference agreement does not independently establish truth.
+\item \textbf{Unequal computation.} Verification uses two calls and
+failure-selected repairs mix 1536-token originals with 4096-token
+replacements; prompting comparisons are not compute-matched causal ablations.
+\item \textbf{Measurement gaps.} Original verification draft tokens and
+isolated timings are often unavailable, peak allocated GPU memory was
+not logged, and no monetary tariff or invoice is saved.
+\item \textbf{Scope.} Current quality results concern Gemma on one dataset
+split. Qwen and baselines from a distinct method class are not assessed
+here; chart-type proposals lack human verification.
+\item \textbf{Exploratory inference.} There are no independent repeated
+full runs or multiplicity correction. Generated reasoning is text to
+be evaluated, not evidence of internal cognition.
+\end{itemize}
+
+\section{Conclusions and future work}
+\label{sec:gemma-conclusions}
+
+The combined downloaded results provide 663 valid automatic
+assessments covering 396 Gemma responses on 201 charts.
+Reference-answer accuracy is 104/268, while 30/42 reference-correct
+responses with resolved grounding contain material explanation errors.
+Paired comparisons do not establish a clear accuracy advantage among
+the prompting strategies, and available draft-to-check pairs show no
+net improvement in reference agreement.
+The notebooks preserve inspectable counterexamples, including correct
+answers accompanied by false intermediate claims or arithmetic.
+
+Next steps are to incorporate further completed assessments, independently
+calibrate the frozen judge, review disputed references and extend the
+analysis to Qwen.
+Future comparisons should add independently verified evidence or executable
+numerical checks, genuinely distinct method baselines, repeated runs and
+measured peak memory.
+The current results remain exploratory automatic evidence rather than
+human-validated prevalence estimates or findings about internal reasoning.

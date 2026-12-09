@@ -1,0 +1,4677 @@
+{
+  "5406acebd4f664db812b3425": {
+    "example_id": "images/298.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/bf9ca22ce7f0cbb758c9a3cba846f2ef1b4b634587bb494f1680f05e79d54ab8.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "6ba4fef5e030d3cd7666032c": {
+    "example_id": "images/300.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/80cc72c99809f94317da01cf7e9beb3eed00e1b90233343522d6278276071bc6.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "0bddb81957be185e566a047b": {
+    "example_id": "images/314.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/308f7669adf0e58483de479ebf50413a12e3cd5c27dd207a8d1b2bad9b10ea9b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "c6d1d8ecbb743b6e41525e9d": {
+    "example_id": "images/319.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/071a64446b346fb91306f3c0adced0e86bba85e26dce921db5c403c8a374e2f7.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "5499a78cdbc00645c0ad012d": {
+    "example_id": "images/328.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/7f4d4e4af86f2d689ce8a285fc8e32886a2a34653c9f294be7847b19bbff3f81.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "43a563b4112bb121256357f8": {
+    "example_id": "images/330.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/bd401e8b3fb6dd608f1aa4ebd29b6de83238381fad8f750429b9f7285755773b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "5fdf7cb9fbd436701227c4c0": {
+    "example_id": "images/333.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/b119588408015a0e3ae4c4d4866c6f6c4af7f0ab847cfaaa6d1b6917b9ec62b8.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter",
+        "other"
+      ],
+      [
+        "scatter",
+        "heatmap"
+      ],
+      [
+        "scatter",
+        "heatmap",
+        "line"
+      ],
+      [
+        "scatter",
+        "heatmap"
+      ]
+    ]
+  },
+  "e60493c67aba999bfb586994": {
+    "example_id": "images/346.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/377798d89d285bc2039459043a304c946f14dad5790f84c56699c2a1ecfd9594.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "0a3fcc998fadda0fa7a619bf": {
+    "example_id": "images/362.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/d626e6bc60fa45c225808f4ea756f52eac9d378f6cb087fea3ce7916e7cab1a1.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line",
+        "area"
+      ]
+    ]
+  },
+  "94f882cf837e69a8cb2d9de6": {
+    "example_id": "images/372.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/c2dde976c1b46d61018b00fd98a9f59a95e4392c73b24374fdc7eed13c06b9bc.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "2933793a1de1fe040f57b29f": {
+    "example_id": "images/389.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/f2b5f5cf15404550d88794b08ce19dd489f7eb239c003490df065e6ceb4a1bb9.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "62cde5c7d3741c024640d789": {
+    "example_id": "images/394.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/d167110856b2a82b62455ddb46c1dd29c1270e4eabb839a317d8d4aa20028350.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "4e1fc94fb26795f11e02dfce": {
+    "example_id": "images/395.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/dfab84afa075d1b335eb2e6279ce42ae0a38888c528a2743f60f61e6e50e9f03.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "4a6c7099c47ee0fae047de56": {
+    "example_id": "images/413.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/fd171ba7e06fb7a7236a1df31028882def4f43eca61224525e4a8f25678a6aaf.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "line",
+        "scatter"
+      ],
+      [
+        "line"
+      ],
+      [
+        "scatter",
+        "line"
+      ]
+    ]
+  },
+  "855637686831bdbdbdec7b6e": {
+    "example_id": "images/416.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/f6478b4b581f24077b2f3a0f8cd8cd3c3905559078a0698b6aba667fa52c29fb.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "1f8291ed14fb9a354f53e64e": {
+    "example_id": "images/431.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/e9b65df75201aed91e69d706eb83b4ed5799b3c5acd8843488e221e4900f407b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "1ae0b97bf0571194241039a5": {
+    "example_id": "images/438.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/6223f4361187d1941d60789bb062acbf30d2851d74233a93e79170a72856a70c.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "area"
+      ],
+      [
+        "area"
+      ],
+      [
+        "area",
+        "bar"
+      ],
+      [
+        "area"
+      ]
+    ]
+  },
+  "dd05be08b11e934877e19335": {
+    "example_id": "images/447.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/9ee1fc45ce24eebf8cb5af7e27fed010e3da2a46bdacdeca6e061d792f280810.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "d4bd9ff4cd22915ed02ef6d6": {
+    "example_id": "images/462.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/da4da4c5849f0585c3ef487ce7f72440301c08a74ea6520d7a4e359bb19783e2.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "histogram",
+        "box"
+      ],
+      [
+        "histogram",
+        "box"
+      ],
+      [
+        "box",
+        "histogram"
+      ],
+      [
+        "box",
+        "histogram"
+      ]
+    ]
+  },
+  "e385600a99dabe799f48986e": {
+    "example_id": "images/470.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/7a1c26d45aa97035fb4fcda7ec3430f7fd81908211282aa9107f407695e7dbb4.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "54f00c571f487de5e5fb5e62": {
+    "example_id": "images/471.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/07d3fcbea1a982a4cc596eb9b8f3660554c6f2f9730afd9c109e7aed513997d3.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "95d8c1faf7228373de9cc250": {
+    "example_id": "images/488.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/6048149987517bafcb15692f3360a22e319ba0b47dde115ca6660903b2a5883e.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line",
+        "area"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "ef0af7a12a8a427774561e52": {
+    "example_id": "images/493.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/8c32851c492910fa37b8debb18290f317782832fcef367eeea6bb0c5291aa82b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "ded86bc0f899af49b45ddbf2": {
+    "example_id": "images/495.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/d598ce5c4f528060928036dda4e54bbd70deeb5d3fd7169aa81960eaee623331.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "pie"
+      ],
+      [
+        "pie"
+      ],
+      [
+        "pie"
+      ],
+      [
+        "pie"
+      ]
+    ]
+  },
+  "87b0dcf7b3984d59e7bc8d64": {
+    "example_id": "images/496.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/f38e09b08fe9f0456aa332eccbbe6351a47943b04123ea5dd3811e1b0c1b6724.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line",
+        "area"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "f6da41eb5d6967b4b2902f85": {
+    "example_id": "images/506.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/917d055483d2e3d5b410cf40ae557e37c06aa3cb9885fd0c0321963042cf2ff3.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "b5d8d3b3ba3581622e593858": {
+    "example_id": "images/513.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/ce1e87388574e418c01347f1a99c966a14d6e03a7b514ac59fb2de843229f467.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "23fb925b4724a679deb6b9b4": {
+    "example_id": "images/514.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/6edb1699c989bc4b3cd1a83f07af9322ba99d4f6ff6a0036eeec695b5c18a4d7.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "a446af0c822fbce626f378ee": {
+    "example_id": "images/548.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/01bbfff5be22ffe9771aac53376717703493f2d81640160220ec54823b93bf40.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "2391c2e607864c5ea758198f": {
+    "example_id": "images/552.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/75c5d271522551f2c9d6ae28498cf0a1f2b2d2c7f98ec359ab2da074612f9543.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "5bd4f98286c406ea18e2ca72": {
+    "example_id": "images/555.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/9faa1f77826ef28612c0121a41024db725149e6a6737b1e99eea05d6b652e187.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "b30f08bc87de68bcb6fa3349": {
+    "example_id": "images/562.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/d5b3b519d0d2406b0008fee09373ad5edfe7708dbbcd61851674657bbedc7053.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "2ce81db66d185ff14a7ab7a1": {
+    "example_id": "images/577.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/401583eabc0752c08c732b33883193c9eda954be62aa59713a1088a9938f3aef.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "6b802d290f3b27e76536a599": {
+    "example_id": "images/586.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/70a1ff4fb863117707595f9ad3f77b3e2fa61f8b133119855125b6491dff0948.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "a4056ea33278225435dc49c5": {
+    "example_id": "images/592.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/88e50056d0e9e77358c0f96032cb7ef86caf4127068e53d99bb4f3e5d5b36151.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line",
+        "area"
+      ],
+      [
+        "line",
+        "area"
+      ],
+      [
+        "line",
+        "area"
+      ],
+      [
+        "area",
+        "line"
+      ]
+    ]
+  },
+  "e90731f20fd33fd2e352dd4a": {
+    "example_id": "images/603.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/197081e28d64f5d4db6873c9d5af7441b0a118967ceb69e665b921486007702b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "ae1af48f5d7eebbe6bd511e0": {
+    "example_id": "images/606.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/bffbcddcd607873e15f300c038cb853331b59d782b9885311afe9b0d6dd46a83.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ]
+    ]
+  },
+  "30bf3cbeb0e04c0e45cacf31": {
+    "example_id": "images/639.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/639850e481dc80b20aad5de93385a006588c0cd96c16587685d92ee389e487c6.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "3be63e075fcef6a9690f34ac": {
+    "example_id": "images/660.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/f067323e2aede6263d8c3fbcdd3384011d6efb46ac9a7b3e734e8b0ba541ede0.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "ba7d24ecfc6431b6bd65bd69": {
+    "example_id": "images/661.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/d3d21fa64da34bb602902e0d2149e0344ecc0a2b77b787d412522697c52e9ef4.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "79450ca8f0d4121d8293c866": {
+    "example_id": "images/666.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/2ca608a67d90dec6bc81c879921bc33addc3c5896e8e0e902cbdea6b67be20b3.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "0e9c27bde7687bdd2425520b": {
+    "example_id": "images/677.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/2bb5263dcbb6900421d92094fb59988b32dd2fab4b7b8e7038831d09d0fedc31.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "43bcd79cf8b59e95b44be1ba": {
+    "example_id": "images/678.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/d9eccdd0e782df51b748a0ea8efb46d97b057f1e4f2d69a05df5292eebd02b9f.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line",
+        "heatmap"
+      ],
+      [
+        "line",
+        "heatmap"
+      ],
+      [
+        "line",
+        "heatmap"
+      ],
+      [
+        "line",
+        "heatmap"
+      ]
+    ]
+  },
+  "0ca4b5f81b0e0ff3d53322d4": {
+    "example_id": "images/684.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/8f783fda4f90ade7a9a6e9d6fab54ad0768d92f54fa56cc48fa64a14b867156c.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "ed0433a3eb16fccc977d7f13": {
+    "example_id": "images/685.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/88a39f053d1a47eece530b0c968f12678a23168d641154baae28cf18f4d8b7df.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "a0705f192a1910d70da4bee7": {
+    "example_id": "images/690.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/cf5df77103451e4755c2bd7d7b94a42dd275dd1c2e358ce61dbd10cd87c47ade.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "4005cb1538e2ca4f1716853d": {
+    "example_id": "images/695.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/1fcad1dda6a285ed7072aeb124c1c966421d5f88a59c2d857821090119c64534.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ]
+    ]
+  },
+  "f6bb155fb42987c018f78cbf": {
+    "example_id": "images/697.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/915188a1dd6d3e1d1b0f727d037238be92dc25f58db7169952fbc4e6c2af8337.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "b15469d22ed741e7bbca6449": {
+    "example_id": "images/699.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/ac2f2393d8b2342df440890237cdece1c8584b07a0723d28270242f9867e7d20.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "c6fa0b14132914707c421f74": {
+    "example_id": "images/701.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/f5e75adfbc3039195d470ad89ac8abac1962860702f02e5fd9ab2556bf1865c1.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "dc2a4e542891a9e0bb9d0363": {
+    "example_id": "images/706.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/13b621e8c885108c50ad40e64cc3dcb9b70584ead3271205eee073c9c02e4155.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "cf573c0706256178df30ee5d": {
+    "example_id": "images/712.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/8dc1010650d570042de13d10b4112aa816a2fee82bf271262cc94e91508a6acf.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "2c83733924ae0d555ae1d3d0": {
+    "example_id": "images/745.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/e164a8246a31b0f757d9c30421788a963bec07e769548e0eaa9ffff1d3b4882c.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap",
+        "other"
+      ],
+      [
+        "heatmap",
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "7de1f00d9206909758c1cd17": {
+    "example_id": "images/770.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/9a913e1f95f449f7e93f4c191b46a2b41a296533f5887d9428237166c0c9f5b3.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "histogram"
+      ],
+      [
+        "bar",
+        "histogram"
+      ],
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ]
+    ]
+  },
+  "d9c6fbfeea6b72e4f5d60f7b": {
+    "example_id": "images/781.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/d7c5e0e5c874f7d6c8455f4f2c5d2627619741a5f27af429c92b4089341bccfb.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter",
+        "histogram"
+      ],
+      [
+        "scatter",
+        "histogram"
+      ],
+      [
+        "scatter",
+        "histogram"
+      ],
+      [
+        "scatter",
+        "histogram"
+      ]
+    ]
+  },
+  "c3d47f2e345e43e4c9221450": {
+    "example_id": "images/794.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/af8b91eb7fd5acab3670ae1e694c03eccfef142b22681444a377148479efb882.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "347c9e36413acafc2b06fe73": {
+    "example_id": "images/803.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/59ed81845d0eb6af1e2e39f1e073c66ca7997ed33f2f3f8120c391ef00b12e51.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "01d8c6f658e18c0d4f8e70e0": {
+    "example_id": "images/805.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/5b4655c8a6620e607cf06f9c71eae6c887a92f2de5fe20e72035fbca932b0f4b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "dfcf0d2a1a562a6e449b4fd1": {
+    "example_id": "images/810.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/e5c8abdaad99fcec46a09f74110aa353aa373e00dc8182d0478354fd05439688.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line",
+        "scatter"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "bc53bd81236848cfe93b1bcd": {
+    "example_id": "images/813.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/441f8c5b06cac1597d972f1669fa87df8396ff43521734705d6a02bdce81c15d.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "874e78d3d9bb95cd663e44e8": {
+    "example_id": "images/814.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/62f1218708e6b0d084436db5a455b539d65914b7f5264bed444dcb4bff5338c9.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "a214787b8f87ed018b9f6a52": {
+    "example_id": "images/822.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/4dd5e88b9bc5d1d7d9472d868c5f62ecf70719acbd38ed7389d76530387f39e8.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "50e0454ea5bab6e73cbe3a3a": {
+    "example_id": "images/824.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/029bbfe2b799fd58513d4d81c37819e2e17a4895a668579c1104752582f77fc2.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "42e620f6c341b4fa0fdcad65": {
+    "example_id": "images/844.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/ed4c9e6996d14520fb525dcb8c1c71c8d82a9a62daf3af893b69fff7e13eebec.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "area",
+        "other"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar",
+        "other"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "61df009ad061f2b680ffaf43": {
+    "example_id": "images/852.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/619f56904853e897e24d202b9decdd52b92783e4caffa99994897f633d03a30f.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "pie"
+      ],
+      [
+        "pie"
+      ],
+      [
+        "pie"
+      ],
+      [
+        "pie"
+      ]
+    ]
+  },
+  "1afdd06b3b969ad89ab1c9f6": {
+    "example_id": "images/856.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/fd2ce87fec28ecd0f96c4113b88491c4852ea5bbfaf7b85b6bab5ad4f544a44b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "89c3e6b57e1e45dfa1186176": {
+    "example_id": "images/894.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/2861b6c8459a0476476ff2a918eddf1acbf69813c63469bc755897e580ea836a.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "e3bf9306c47a0016b0f9691f": {
+    "example_id": "images/905.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/78a504374e036920eb735cb07bd45254b6e437477f18304d4c3b21fad1121fcd.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "6b55f4356f4aa64987a2d83d": {
+    "example_id": "images/908.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/9c1dd48af035185d7187739426daccc21ef2429feb910355eb0205f02ecef5db.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "line",
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "line",
+        "heatmap"
+      ]
+    ]
+  },
+  "757ed9322b0870d46b38ab62": {
+    "example_id": "images/924.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/dd0e3fdcbeb95d1c96fef6c78d2d5090c058bf05a01ca7013199d30b23b0c244.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "2bf46be3f1af2392ccc79ada": {
+    "example_id": "images/925.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/e5df7ff13b434987f317ee8e6aed06d3c8cffa7fa0385065adbd2078473d5b63.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter",
+        "line"
+      ]
+    ]
+  },
+  "8d237c8c0181c30e91609149": {
+    "example_id": "images/929.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/2f52db927c29e50b46f14e4e67acf48e0c3d65c4acd2d0f3e24006795656c5a8.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "d581409d346e66ef95421d54": {
+    "example_id": "images/937.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/8cef7d0436960fdf36dfa4a7c4a5d80e5d4234880e4b006ee87280819a9fe284.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "38aa0490eb32c5410eff3439": {
+    "example_id": "images/938.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/52dcf2bc404125e01f69c92a433c79ad66fdd10414d5a72cd0179391296830dc.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "9e10aef4ed5106a6700e8875": {
+    "example_id": "images/945.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/0b63226c80597fade73c45d322ad7ba607581c4641958cf34338bfcdba36cb29.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "other"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "866eeb9c74b72f568b9e31db": {
+    "example_id": "images/952.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/00fbead93994674b7c0f9c29c512bedb4eee8d3fc05a2df0600ce6e2cc3c948e.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "c97b0e5129b2e7a390dacfa0": {
+    "example_id": "images/954.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/89dd3c3bb81bf09173689799d85f21dc6889b98a8ad7a5c980d53c90f19cf2e0.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "88c43d06b169769fb76b0ffd": {
+    "example_id": "images/962.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/10244333bf4854c0f1957ba7aaa06ca70b6e6a59e7231e0c72fff91b062522ac.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "line",
+        "other"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line",
+        "scatter"
+      ]
+    ]
+  },
+  "02097b8490e8917cfb4abc0d": {
+    "example_id": "images/974.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/965d99406471d52bef30754f3c4b552f1482107fc60b6d35546213730864a3f2.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "e7dce7c17a9684cad6d35ab4": {
+    "example_id": "images/1007.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/4ef808f95fee962e059d6253122833ed492a92c78ebe5abf94c32b62e8d68e68.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "e23b08d9ee8b6a5577db5328": {
+    "example_id": "images/1009.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/e1620bd560e864a85009193a2fa3939960867f064e0d676c069e653a6b6eab95.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line",
+        "other"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line",
+        "other"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "b7aacc20ee1864ad61a9febd": {
+    "example_id": "images/1011.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/b93c08c6c6ba412d73195594a018bf553a167caa5aa4234cb95ce1f5238bfab3.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "c764ab67dcf0e5ff176a6686": {
+    "example_id": "images/1022.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/4b48896dd48b3afd534b26d07b4271b06bb972cdb37cd3c0893a6144000b1390.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "211fc17aee46a3ff35eb9ac4": {
+    "example_id": "images/1036.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/92382faa5cdc87efb6767f73084cead875ea251195a2786f594ee4f92bc004b8.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line",
+        "other"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line",
+        "other"
+      ]
+    ]
+  },
+  "9fbeb17a2ea4f4d1149b1ae6": {
+    "example_id": "images/1048.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/4ff890e333067d87ed12f48f8d69f89589afcf92ab35afc55635632280749cd2.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap",
+        "line",
+        "scatter",
+        "area",
+        "other"
+      ],
+      [
+        "heatmap",
+        "line",
+        "scatter",
+        "area"
+      ],
+      [
+        "heatmap",
+        "line",
+        "scatter"
+      ],
+      [
+        "heatmap",
+        "line",
+        "scatter"
+      ]
+    ]
+  },
+  "89db20c747d746b01957209e": {
+    "example_id": "images/1074.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/1312914975100f4f3b2a81ec075954691b14a6cb3b66d8db8f96182e855f158b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "5b05d72e270a66722390d3ae": {
+    "example_id": "images/1084.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/d911b97a01cb1da0d88bc7a00865f0974bd1df53f13ccccaa9535c41978a6c03.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "0928f01d8be937680733c530": {
+    "example_id": "images/1098.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/0aba49f235ab8a2f0a23e75cbca1d6da3f0326cb4b4a2a64c17a74ee6506181f.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "05c070d27ce8fc5f6dc4993d": {
+    "example_id": "images/1112.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/afbed2547b026a3147b26df88524808d881aa9480b038ad340c9f72c7c21bf70.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "area"
+      ],
+      [
+        "line",
+        "area"
+      ],
+      [
+        "line",
+        "area"
+      ],
+      [
+        "area"
+      ]
+    ]
+  },
+  "b43bf677f0c460c4d649b421": {
+    "example_id": "images/1122.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/4672a57723c11f15924abcd7be2ac29dd2f0ba02e40b965f3e106b662ddbc78f.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "e65c2275537ab91a3ca36a54": {
+    "example_id": "images/1123.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/27358629b083919df599442bdf3c4c9d23e60351b0ab08fa01a374a4b6c2e79d.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "2634191780454b22ff23a8ab": {
+    "example_id": "images/1125.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/425ebbb4fe3c0507615074f2267a96fe5dbf47d286766f5c5fdbcbb3ca1be5da.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "69791a467ed17fa0fa79889b": {
+    "example_id": "images/1132.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/f2dafd98ad42a771bd7e898e284f6e908b804ec8cf8a20b79c722e9ca4f61f42.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "b4aa5b14df8fcc071df57386": {
+    "example_id": "images/1144.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/aaf9acb3851f5c2d5568d65bb94cedad98665e7c2260554ee0c74353b0ea50f4.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line",
+        "other"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "b0530c8abcfbe043ce0f5257": {
+    "example_id": "images/1153.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/3667ef5a7582020def7d35a42248eb11a7070984126e6ce06623e523471069f2.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "d35026d5ae9f7aef7375b305": {
+    "example_id": "images/1159.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/8072137233c33bd1a798c9be53fdadc754bf644b518cd6e5a60da171fe227383.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap",
+        "line"
+      ],
+      [
+        "heatmap",
+        "line"
+      ],
+      [
+        "other"
+      ],
+      [
+        "line",
+        "heatmap"
+      ]
+    ]
+  },
+  "4bf34d69253ef320875a77ec": {
+    "example_id": "images/1172.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/bcd5e1f0952787cf2dcbb62c9b387fb8dcdfe49146d528371ae87b0c12828ea8.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "5b7433e65b47c409a24966d2": {
+    "example_id": "images/1174.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/bb19ae4144ae4c40065f4cafbfd0e56863ffaddac80ab125ff77517e62323da0.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "9631c9cea07e660782212fdf": {
+    "example_id": "images/1181.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/700087e37770ae60a11396d2acd23c75acdb40a6198c3a0f849d57263062ed62.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "012daf0964b735c203461afe": {
+    "example_id": "images/1183.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/93908ecd1e02729c9b477770289282b3839e1dfdafea70d81a8eaca78cb962a3.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "5e82f5d4a75faed5f8c10b47": {
+    "example_id": "images/1196.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/712622e47f3aa7ead9add3664f571094dcc62590bb406d270bb2a8739c408cc6.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "7ef817c3a698c540620adc44": {
+    "example_id": "images/1212.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/1c5e2dfa9a6a0d46e357496146d73aa3d3e53550bfd1b7dbed3ff8397edd98c6.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "b63aae703c7b7ba1540d07e8": {
+    "example_id": "images/1222.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/169a403e5f0406231d734153d2c0d8502c014adb7b910669de6950a216e79ec4.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "3390efc4fcb775de0777f0c2": {
+    "example_id": "images/1223.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/6a97719017a2935a86d0663342d6a004e985a3879b182801d0c76d0ab3215fbb.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "4c49fc08af025bf58d6d6875": {
+    "example_id": "images/1225.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/b980f5ff8cda8069b4152060324be63a43077afb5f208a8aa52773de5b2a41d2.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "f290a90d924f873e59dd26a1": {
+    "example_id": "images/1246.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/b29da81b5d3601920f4b74b1ec950f4a2d431cbb88fb758bdbb3b4482314e032.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "5b37f01be4dafa3194976a4c": {
+    "example_id": "images/1261.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/4cde285a75a21bfb14a86ff3ed1f1115f24e2246da0841f17e1f4fda4fb17a95.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "7c2f609a130564206b440d85": {
+    "example_id": "images/1274.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/ab94407eb71a38bb3a22d2af704954e39bf77d395fb429779c2cf1c183b9c38a.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "890844ac51906654000a27dc": {
+    "example_id": "images/1286.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/c7521c130d4e9a447c6f54c5daeb137724f18e1c45ccb0347f31e46e76140cc3.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "b0da79992a6b240774151d37": {
+    "example_id": "images/1294.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/5fd1271864580c5597d23bde3f66c6228e7257a9c589554cae6cf607752278a2.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap",
+        "line"
+      ],
+      [
+        "heatmap",
+        "line"
+      ],
+      [
+        "heatmap",
+        "line"
+      ],
+      [
+        "heatmap",
+        "line"
+      ]
+    ]
+  },
+  "90a55e5e4c545480de58d96c": {
+    "example_id": "images/1298.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/5c7e5e892dab7f38f1919f11beaf70ecd538e3ef4e3fad1e8147eb30d16780b8.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "26d9b900e22fdf0b7c9b79ff": {
+    "example_id": "images/1306.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/cb5fc7a28134ce990723765d986b3d78eb03103d9fad7201217671f9ddecd50d.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap",
+        "other"
+      ],
+      [
+        "heatmap",
+        "other"
+      ],
+      [
+        "scatter",
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "3afd4c9d1c60d756adc0cf2d": {
+    "example_id": "images/1322.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/e3fa93b6d7256d0922fc4c6b84925cc2b8da202edb71f13dabb580f3c25e2b38.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "08238a04c5e5bc984e3c6045": {
+    "example_id": "images/1327.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/5d42f1687884d78f399fd4d068e99afec2eeb8e7a2454e5393507ec8bb93b48d.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "9fcbe646d6fccda34951e5af": {
+    "example_id": "images/1336.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/52356b932ef907716afc288ac07fe0d5ef8ef72b0ba469fad110f1f319a7b531.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ]
+    ]
+  },
+  "b3fbe663f4934fe5b617d02a": {
+    "example_id": "images/1346.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/2727c7e775c2434b0a447c6b9dbe84fb122a72985ffb8099e7f11f340245b744.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "other",
+        "scatter"
+      ],
+      [
+        "scatter",
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "8abbebd199e622cc1a6c2768": {
+    "example_id": "images/1353.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/6ea170e19debdf7190c165af358df8c05f6f87544722910a9ec9ea3dbac05d4d.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "851b47e3151a3b8bc840e6ba": {
+    "example_id": "images/1360.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/20cf3c4e7e5d7198f2e42c5dd04827097af1776d2bcc5f59a605c03ddcd986d0.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other",
+        "line"
+      ],
+      [
+        "line",
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other",
+        "line"
+      ]
+    ]
+  },
+  "b191d225930b20a11851c78e": {
+    "example_id": "images/1363.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/2baffefedc6acbce9e8daa0749d6151ffb4ec8d807e09d295b233f97b138cc14.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "4917511937353ce28617579d": {
+    "example_id": "images/1369.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/f5a3a86aaf95f7aba12aafdfb926403b55a3b3b21afe57322e8d04b8fef4221c.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "37200d4339dd37df113e32b6": {
+    "example_id": "images/1379.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/a49827859c69bf855675bb2e1d2e29b4b574c886ff8c28a2dba0dd492e317227.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "3d2483416abde4c72676758e": {
+    "example_id": "images/1401.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/9fcd2a94a153658886d35c02256864011235d546e852422d0ec672350f0c8b7f.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "ea081460fa2ecd7988e69972": {
+    "example_id": "images/1405.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/6fda7d80eec324c7311e6d773f118ff9f23990f81d1b6c01ad344f71cd151381.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "e285df59768b9396219ad1f3": {
+    "example_id": "images/1406.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/a3a5539762848b2dabde7da855bf731bfc37d73a06da7a9de80c5b77a5b912db.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "histogram",
+        "line"
+      ]
+    ]
+  },
+  "5e58be311d62118797388327": {
+    "example_id": "images/1409.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/b4f9c5967604e8f51fa4eb6c836734a7d61eb24363586245878ae7b1edc24040.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "b3216db281a7e09f722ca7a4": {
+    "example_id": "images/1432.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/496dd92c2e8a601d25a17a8bf04dae9a9abfb4e586163a4f01d1f5ea207409bd.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "8ebd09eb9c1fb82f01740905": {
+    "example_id": "images/1438.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/de9e085aa6d17e1b78e65cca935cc07e9a40a7eaa2e8b9fbeecce15eae197eae.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "38e33ef11914f45d8dbb621b": {
+    "example_id": "images/1449.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/631a760bda41b88e34a2cd6320d17b33274a530a25ea6ad1d3d73d17a7712851.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line",
+        "heatmap"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line",
+        "heatmap"
+      ]
+    ]
+  },
+  "30a4369465cbace72eb8c7a0": {
+    "example_id": "images/1462.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/3850089bd74a23fcb60442a5544f21c5686f0df36d2fab9fcfa197971ee62b2e.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "89038ba102e775e2e63b660a": {
+    "example_id": "images/1469.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/216b3070e6e827a2ae7d20534c5df295e799ade8ef1a6efbc3896add5ec719e7.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "58c7ca125277f1205052348f": {
+    "example_id": "images/1472.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/1cb9f3cb4c9f3e372ab248a4b9dc2cf75cda32feb6b6ac0645562c34272bd6a2.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap",
+        "area",
+        "other"
+      ],
+      [
+        "heatmap",
+        "other"
+      ],
+      [
+        "heatmap",
+        "scatter",
+        "area"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "ca4ad64a72dfb645289b05aa": {
+    "example_id": "images/1474.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/b39ea666ea234c574cb89ffecb2c9f9a0287c3afa4b6e64787a6495f0dd8895c.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line",
+        "scatter"
+      ],
+      [
+        "line",
+        "scatter"
+      ],
+      [
+        "line",
+        "scatter"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "02314987a011ec760cfe2caf": {
+    "example_id": "images/1489.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/562aa3409028a96fc982c99ad9eaa5e7789b068d49f2c563fa2946de02159334.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "a415aa1d055ac53251183dc4": {
+    "example_id": "images/1495.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/685789eaa8ab45acfd0fd6ff053bf047ec25dc15e73e3367d8d3c07aa720f339.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ]
+    ]
+  },
+  "6b9193f3e44b106012ee5725": {
+    "example_id": "images/1496.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/a5204793a9e119c2efa72a92ea212ec4e6de8427128be950515cc75b49b2be70.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "605d1c75c98fee654a3ee87c": {
+    "example_id": "images/1521.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/7d874e12e4b115ab19aa951fb07fd6de01333a99b3e01b0cfa0e9827aa302208.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "94c5630a747c248683d81e43": {
+    "example_id": "images/1532.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/557538189e60626bd4d30cfb789c128311d6b15595295ecc9acc84fad496cb11.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "2e08d5096fd1556ef22e801c": {
+    "example_id": "images/1536.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/2ba85400fa36082780e66fba6c36882ff7ae3eedf004800b216fb2e36d9f5598.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "6d41bf7ec10f794b70173f8d": {
+    "example_id": "images/1559.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/b027fb3e97df23652fdbf84e93b471a2d8cef9dea4b2e176ae97487b388da6f3.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "f3869030f4d0b7fe880d4998": {
+    "example_id": "images/1573.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/776ac787d5f20f169fd179a30076eb4193860870c26e17cab16224011f8fd22d.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "area"
+      ],
+      [
+        "area"
+      ],
+      [
+        "area"
+      ],
+      [
+        "area"
+      ]
+    ]
+  },
+  "4701a77ccb15f9919743a1c9": {
+    "example_id": "images/1575.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/6d054f195f09a2fb7ba2e1d24f4360a6aa103d705c0ecd7bf4bf17201b2f4cfe.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "7025c21818f67808e7649506": {
+    "example_id": "images/1582.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/315b6d302fb7d0a5119507f28b040f029239fb8926abefca36e1f7246f9efa9b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "6abdb0f4359b931efcb5df68": {
+    "example_id": "images/1583.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/e8c101ae79d6d69d4156ad944f20fd3d338e43f32a0025d30661deadd4422645.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "9dbb51a9014c1f25710300e7": {
+    "example_id": "images/1584.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/e53247ab7704d144894676ecfb09823e39212eb8780dc2f310ebce2edf499422.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter",
+        "line"
+      ]
+    ]
+  },
+  "74771feaa3e83f721ef70ac9": {
+    "example_id": "images/1585.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/18b5d50fecd0fe051793e6161418bfea3347f3356bba2d593a7d9321fc31f949.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "673d0976228382d045daff99": {
+    "example_id": "images/1595.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/c21689b214838effddc0f6d79de8902900fe93b2fea503159ea71a9698aeee92.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "28be942fa1c5bdbff8c50a8a": {
+    "example_id": "images/1600.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/c996ea8f69d1acf5137ce0c97f006ada1aaf6f182b2dec3a049970677ee40950.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "2d1cdb8ad1bac0bef3cb03e7": {
+    "example_id": "images/1603.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/3e28e02a898298b92b0d2c8e1af5b9c9a51b6f23ee3abfcd55a623254e0a729e.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "e066416ea41b6fe8171ac79b": {
+    "example_id": "images/1624.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/c0bb9f4b931d5087733367a09b32974c035aa9fe2eaa616bdc75b48dd06edd86.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar",
+        "line",
+        "scatter"
+      ],
+      [
+        "bar",
+        "line"
+      ],
+      [
+        "bar",
+        "line",
+        "scatter"
+      ],
+      [
+        "bar",
+        "line"
+      ]
+    ]
+  },
+  "41352ec8a329187bd57efce3": {
+    "example_id": "images/1630.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/6f0688fbce22270f25bd50d4a9ff3f99a4f534c7a96c5e07f50ceec794413535.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line",
+        "other"
+      ],
+      [
+        "line",
+        "other"
+      ],
+      [
+        "line",
+        "other"
+      ],
+      [
+        "line",
+        "other"
+      ]
+    ]
+  },
+  "94bd94b6e691a4a35642d1dd": {
+    "example_id": "images/1650.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/2e27026cc4be1949128220416c6562298d5f78f7b95a08db1cbc0826cc67aa06.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "287536994cfd06ab8d1ed762": {
+    "example_id": "images/1651.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/fdd1941eaecf5c9fbf213a154158259bc9bfb79b3a8d10d2775a3fc9665911d6.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "412d7c7619e88ac0965e057d": {
+    "example_id": "images/1653.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/3d93d5cd89290cd9abdd13d8735dbd21ed2b80827dc3b59371e6fa0e8b254f52.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "5a5525cb95eeeb52ee90b8ec": {
+    "example_id": "images/1654.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/88fe522a765e7e447ff732f7a9d16517789ebe5c64796971a52377b65dbacf19.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "afffb61f5b203f020af458b3": {
+    "example_id": "images/1661.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/1284e7e7b6fc86ca633ebb77abe45e80a22ae7f37781f719808b63ddae9f399a.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter",
+        "area",
+        "other"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter",
+        "line",
+        "other"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "423687dc7e782fa453dd5870": {
+    "example_id": "images/1664.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/2d572defb89f13b90c17f47a8b3fbd7233cccffe250d52aa75d663b10964dd1c.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "09492fceeb9c78cfcaa8509b": {
+    "example_id": "images/1680.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/1b2bab677d6633cde7d964273756b95b9b9883b0ef3f15710a1e28bee5f5e682.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "area"
+      ],
+      [
+        "area"
+      ],
+      [
+        "area"
+      ],
+      [
+        "area"
+      ]
+    ]
+  },
+  "80bb75a5bdb4d936caf023df": {
+    "example_id": "images/1687.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/ab50b911b2cdaef2199708221147150a6ad8a8bde67ec931e020af7c5602546b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "f344f1475e0aaed3d627ee30": {
+    "example_id": "images/1690.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/deb13fb02cc055addbbf78ee5f9074bf6b1cc300a448d00519107dfa7c29decd.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "ada65b917e4c5d5b34457f22": {
+    "example_id": "images/1695.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/318d74ba776423bdba183a5b4c304af79ab66cbbc85bad4b290b7e1c0a03264d.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter",
+        "line",
+        "area",
+        "histogram",
+        "bar",
+        "other"
+      ],
+      [
+        "scatter",
+        "line",
+        "bar",
+        "area",
+        "other"
+      ],
+      [
+        "scatter",
+        "area",
+        "line",
+        "histogram",
+        "bar"
+      ],
+      [
+        "scatter",
+        "line",
+        "area",
+        "histogram",
+        "bar",
+        "other"
+      ]
+    ]
+  },
+  "58cfb69451eee42168cd0839": {
+    "example_id": "images/1699.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/1725dccb2afff05d88e9719f998e06d1d490eec76f14c342f437ca07297a442c.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "07210e1f3a3b7c625f4986c6": {
+    "example_id": "images/1701.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/ffba1b251e00d89511a9e920da77626810d42cf87ce628f718ad991f546d712f.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "histogram",
+        "other"
+      ]
+    ]
+  },
+  "9912ac2cfcd6583637638d93": {
+    "example_id": "images/1704.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/e8efc58caac55142391ecd47c008801ef56b8ceb2bd61426c2314d1544fc4ade.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "area",
+        "line"
+      ],
+      [
+        "area",
+        "line"
+      ],
+      [
+        "line",
+        "area"
+      ],
+      [
+        "area"
+      ]
+    ]
+  },
+  "cc927c07ef3fbaa3e5d8d74d": {
+    "example_id": "images/1706.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/24a700253e89be4fb23a9871addf52b50cddcf7407b8d02a4e0f167530530842.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "line",
+        "other"
+      ],
+      [
+        "other",
+        "line"
+      ],
+      [
+        "other",
+        "line",
+        "heatmap"
+      ]
+    ]
+  },
+  "209b5fdcedfb257efd051a24": {
+    "example_id": "images/1725.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/27e9115782b8dbe251aa23a325b28d650b3c64a0d388b53e5d8a3f8335a40877.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line",
+        "area"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "5ded17e8603e9862fa1e28d7": {
+    "example_id": "images/1739.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/2a2ab8db26d244bdccc9a2ffd8497d6ca2f77562aba6c4c85da4805c224fd602.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line",
+        "area"
+      ],
+      [
+        "line",
+        "area"
+      ],
+      [
+        "area"
+      ],
+      [
+        "area"
+      ]
+    ]
+  },
+  "25751871f159b39e3933190c": {
+    "example_id": "images/1760.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/9078a3ab8211a9e7b1ac50b7cbe8d8ead347c1c8346aae3f921d4154dedd6ef2.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "heatmap",
+        "line",
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "50d0fd3929a98fec527bab30": {
+    "example_id": "images/1763.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/1a93a8dd6f721e9c649bff2406d71aad239607e14bdea25dbb750fd5898dbd3d.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "5ba56b224b10a50b199bf9fe": {
+    "example_id": "images/1769.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/2e3aebf714ad34a0daeadfa325f02d429d00bfab25dcdbed997ca16632ed62ff.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line",
+        "scatter"
+      ],
+      [
+        "line",
+        "scatter"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "6856906ae81ff9c305af12e1": {
+    "example_id": "images/1785.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/a12eddfde78dd8f29fb0305f2f0eccc87e5ac03ac5b7aa5249733f81a62e8e64.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ],
+      [
+        "histogram"
+      ]
+    ]
+  },
+  "0db1e65b03586bc898ef4406": {
+    "example_id": "images/1786.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/21616bc261947a975abff7a3cc8490a07497b36bfefff3c77d822e2f07a44ad2.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "6ee745203c4accc418b0b4fe": {
+    "example_id": "images/1793.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/3772a55648aef29fc53f96b3a7ef0b8eebd50c419c1bec06a40622a2e6f0565b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "564ba15692949d44cd54c4c5": {
+    "example_id": "images/1803.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/15b74fbfeacb9e703743c906d6d966a31247b7a7a96564022e1668c0b5cca11a.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "4f39dafc81690fbbbf94b2a7": {
+    "example_id": "images/1833.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/0de76e1b39a91b1c62d0c4389bce13b117b7a1cac081ea59e3c6bcc2ede41cc7.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "d39116c90b6bd96360bf8ac7": {
+    "example_id": "images/1837.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/adc3d8667c40b42758173f8d0590b41e944e6209e43390b2910897e89ac32b22.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter",
+        "line"
+      ]
+    ]
+  },
+  "032dca2dee8fab4251e48a7f": {
+    "example_id": "images/1841.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/ac79b050f2bb02a468eaeb2a2ebe84ed352dc2eca0205000fcd7ab39967f5fdc.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "e28bae50794866496bc87dc2": {
+    "example_id": "images/1843.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/c01786ab008806593114112ae0c314be07e3177bb83bd50a18aa5799dfdd30a1.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "c28f1b2803a71f816b3ee2e7": {
+    "example_id": "images/1856.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/e03d8cac6c5a7278b92e286732653db4d838f624249f53009de822d8a35427ce.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "438f25355c5ce1beef712dd8": {
+    "example_id": "images/1913.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/fcef3a35589d0607356b9ffb93b1accc5411b19e3cd10e096eb38dd02fa0d76d.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "1132781472eeaeebeb3e0be4": {
+    "example_id": "images/1921.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/8e5366fb6717ef95cda0d9b56d57a537718d8f4eeaed2e5564d6686dc597a513.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "scatter",
+        "line"
+      ]
+    ]
+  },
+  "7713b9cdcf4417e2e5e2fc96": {
+    "example_id": "images/1948.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/f3da8ccfe43b0d0073c7b34eb017fb4ea738c40f458aad66ba6f229d3ab5fcd7.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter",
+        "bar"
+      ],
+      [
+        "scatter",
+        "bar"
+      ],
+      [
+        "scatter",
+        "bar"
+      ],
+      [
+        "scatter",
+        "bar"
+      ]
+    ]
+  },
+  "79c963c33dc5f61f818eab0d": {
+    "example_id": "images/1954.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/0550b7cfc9877fcb829091bf368f5fee0a1b02d6eb68d433fc5869ccc4ab6cec.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "pie"
+      ],
+      [
+        "pie"
+      ],
+      [
+        "pie"
+      ],
+      [
+        "pie"
+      ]
+    ]
+  },
+  "f6e295d8674e2c34a54b4a68": {
+    "example_id": "images/1958.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/62956680f28bd75970c1af37de21d4b5cab40bd97640296c2227a194bf1d487b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "7d5cf3ac2fff1680b02a0124": {
+    "example_id": "images/1970.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/f19823aa8178b0b14cd4a91afc857a1628484c42e1905a3ef402716abb418eb3.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line",
+        "bar"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "f66def74176c67b91afcba4f": {
+    "example_id": "images/1973.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/703109cd4f4b436e5402c93510e19e0f49e63e485f5397145aee10c3617676af.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "b443584328dca56541c0283f": {
+    "example_id": "images/1993.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/0d59c95cfae529426ab139d9d9eaa8f69ba5d1ff7c7c473dfc1ba58409dccafb.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "dc544b43c1347bbab52e00d5": {
+    "example_id": "images/1998.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/841b9c2cc5d50f384dd8a065df5ace0d5f7146140666ad15d64bd1ab62b651a1.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "c897440b6450ff3b767de61f": {
+    "example_id": "images/2000.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/cac0d9fafe57ac325d6a5616766268958eaa634336a2b0b261678538c472ba34.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "6f35f1ae3b2da73bf302c4a7": {
+    "example_id": "images/2005.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/bfcef5388af012a5c20157c1897f8023d22ab3dc34d0d57749fc1e093b67e7f5.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "0852ad3456c1345f8002e491": {
+    "example_id": "images/2016.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/71d377c40a6c94761304a6f43ab4e414acb356885622b078cb71873f2d55fdd7.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "14a286e1f20a95fd92d053e6": {
+    "example_id": "images/2035.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/ba49648e092ab58ad8fda67824248e14d3e07c4997074c1a61146dc565c0c033.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "d4e84d59ed3441a4ec11cf25": {
+    "example_id": "images/2056.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/e98aebeab635de5152c9ec6a24690ef74ffba996ca2b987ab16b17e6f72a2cff.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "f96559703393246cdfd47c82": {
+    "example_id": "images/2078.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/25229d28529c338c8aff014011fd53ca8cc2bada4b59711152458e7aa3df9828.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "7c8f26c5b6302b7dc7ffb63c": {
+    "example_id": "images/2089.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/547d2fab61aefa7bd96bc3decad9821adfcb9388d64c6805ce90889dcb249b75.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "d5d6fe2162baa61443bd2b8a": {
+    "example_id": "images/2090.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/66998b9eb36aba774dac1c125963baa073643ceb0c40df483481683c32a92718.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line",
+        "area"
+      ],
+      [
+        "line",
+        "area"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line",
+        "area"
+      ]
+    ]
+  },
+  "64e8479354d2c7593d5535aa": {
+    "example_id": "images/2124.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/434e04ad6a1a0ff0baf1a2a482c4dfa01b4d763d55ec2915606094c0dfd83cb9.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap",
+        "other"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap",
+        "other"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "dd3b40b827d3c5eca9e485a5": {
+    "example_id": "images/2149.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/9a89f3a95566293b2dede9878dfc767c2e87e4c9c1b9c4af98de8de91a03f187.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "2c097ddd053cadb8985c068b": {
+    "example_id": "images/2166.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/00e377b9c4bacb69189eda4fe11f2f4775c6a2eb9799735fcf32b2dbb74d87c0.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "fed527c82ac88f65b3d5fdf8": {
+    "example_id": "images/2177.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/17fa895bcd4d8d5c644c977d326e8623526bfad49269e868177a6a4bbf7b7b89.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ]
+    ]
+  },
+  "5a1db52c175889c72ec12130": {
+    "example_id": "images/2181.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/5e3e5f2fd14e2e6eef1a9300e1f941749019100e1a4cf00e234bf41660c7dd15.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ]
+    ]
+  },
+  "d639d010677d025730c36d8a": {
+    "example_id": "images/2188.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/cedf28190e71fde2abd5ae63ee7804cb3fd54a0a8032e001905ac482367555f4.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "7483e67dd8cfa36f68b006f2": {
+    "example_id": "images/2191.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/ed1ebf8df786ddbd4c537578a985e546d35908419b9c615ce7d7ff982189ff0b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ]
+    ]
+  },
+  "f1a70d096f3e3e876760c273": {
+    "example_id": "images/2201.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/a5ba8944c4a515dee175c8ffdd7bc962f23876998a2d7d9f9a45bf89b51a7f84.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "890741e906793f47ec4adf79": {
+    "example_id": "images/2203.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/aad68357a61dc0d0235e78d896231607c7063e8b1ae60024a8dc057461fb6d86.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "line",
+        "histogram"
+      ]
+    ]
+  },
+  "f84a3d0b90c23e384da83555": {
+    "example_id": "images/2211.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/dabf2d47f36411426e24be83bb886370367dd5c798295be3b97b41fe06888429.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "030ae8c1e37c723d23d397d8": {
+    "example_id": "images/2221.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/522e17811c20c27f2c2928321b65a352e4304c5d071811bbfda7513228ebbbc9.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "e42ca0a4f7bbcecc2fe66366": {
+    "example_id": "images/2234.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/caa0d5e328124bdb2845c8bf3f67a0bcb72b6d2f539e3d60a5a30771a1eff2a3.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "bf846245dfa26bb6cf29fd55": {
+    "example_id": "images/2236.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/a5e63ea655d11c4e13af8f5ee750abc7132f1b63f9d98066384d4211efa9a014.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "e6207b9c668babf4a7c73af6": {
+    "example_id": "images/2243.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/9af0ca77b24c0f10efc9898ed63b63ef0f78d10f223dcaa31b05b1c30cef30fd.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "f11594ab3914d0d62b0120fe": {
+    "example_id": "images/2245.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/ab14513cb0d11264fa2ab8bb309957d60fe45d741cfd2b0479944141bd5f9834.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line",
+        "area"
+      ],
+      [
+        "line",
+        "area"
+      ]
+    ]
+  },
+  "b30b43e67b3c3358a5b70582": {
+    "example_id": "images/2257.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/db0d3a95918c902f56719cc3da5795d0e0e6ac8c47e26a8fc03da6aa0f0105fd.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "43a6a43198b88af8570ef490": {
+    "example_id": "images/2279.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/d0e594acc6791e9c43620c5cee110819cb367fe1141b35edca39c45e6ba48dcd.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "2c13c48f5500d752fa7352d8": {
+    "example_id": "images/2287.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/73a82aec18407e3244a4110ad313014087956ddec908cb32d21c894261b4db0b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "b52b9f8eb3f398d9c458bfa1": {
+    "example_id": "images/2289.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/b834c71a8eac73e1cdba4f983b69fdee19f32f1b922ca8454310e03b41f669c7.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "611b7e6b9ef3b055a1ab746f": {
+    "example_id": "images/2290.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/59cf903b3f44e7e17172469f632d76e74d73d09c31d66753eaf7511266b8d2e4.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "64d6a46cbe974f52026bb5fb": {
+    "example_id": "images/2291.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/9e9e6e5a43ee01d0ab0d71fcae3ec4956cfc31d5e57597693dd6da0719291326.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "aabb0e51d0d34d47d48c801e": {
+    "example_id": "images/2296.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/888ef9d3c43ac991c39e48a8a30eb9e5e972aa0710c5309d8c92c18f77d66932.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ],
+      [
+        "heatmap"
+      ]
+    ]
+  },
+  "773755160e44e6526b47ac9b": {
+    "example_id": "images/2309.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/9c296cb31b972fa2cac190f0f43f1a967add763b960476b535a202dd0efa6b36.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ]
+    ]
+  },
+  "9b1cfde73514d9c5d973c6ff": {
+    "example_id": "images/2310.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/68a791504bd6b9ec893012b693fd30b28cb9555a3bb43a17eb84c338f28c8728.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ],
+      [
+        "other"
+      ]
+    ]
+  },
+  "92210a2a2b9582e8ac58e8a9": {
+    "example_id": "images/2317.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/4f05b245c6e71efaa0a9fd31c8f0b007f0974306a2f00c3b6120c572059e410f.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ],
+      [
+        "bar"
+      ]
+    ]
+  },
+  "973c57ea14dc54348d817350": {
+    "example_id": "images/2342.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/01b43a5a6a49edb03b361afcec07f6318cb10ba213b25de56f7b9117f75d36a1.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ],
+      [
+        "scatter"
+      ]
+    ]
+  },
+  "af4967ea2bdfeea558fa45fc": {
+    "example_id": "images/2359.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/5f97edc92aad4e06127187ea9ab4d034c12f49ea471cf6833652d4765b99bfb7.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "histogram",
+        "line"
+      ],
+      [
+        "histogram",
+        "line"
+      ]
+    ]
+  },
+  "192aaaa76b7700b866bfdbfd": {
+    "example_id": "images/2365.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/56e6ffb0c3f7299feb574c34223dc8f6097001a57e8b41c9d29abf9eccf6859b.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ],
+      [
+        "line"
+      ]
+    ]
+  },
+  "267733245adfd03c4351d98a": {
+    "example_id": "images/2394.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/6424c8a4d65f0e7cbe27a905ebdd5f9ada656af1257642829663255b077b2e1a.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "line",
+        "scatter"
+      ],
+      [
+        "scatter",
+        "line"
+      ],
+      [
+        "line",
+        "scatter"
+      ]
+    ]
+  },
+  "d9134fb482b0106f7ecacc7c": {
+    "example_id": "images/2399.jpg",
+    "image_path": "/Users/piotrjurczyk/Documents/DS/NLP/Hallucinations-in-AI-Explanations/outputs/consolidated/gemma/images/4af6ad1ef5306b9256d3e181ab593e1614f714299749e7d3d0415fc0b6defadb.png",
+    "human_verified": false,
+    "chart_types": [],
+    "proposals": [
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ],
+      [
+        "box"
+      ]
+    ]
+  }
+}

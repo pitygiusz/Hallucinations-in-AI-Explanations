@@ -20,7 +20,7 @@ class PipelineTests(unittest.TestCase):
         self.run = self.root / "run"
         self.args = pipeline.parse_args([str(self.source), "--run", str(self.run), "--poll-seconds", "1"])
         self.manifest = {"provider": "openai", "model": "frozen-model", "stage": "development",
-            "chart_limit": 25, "seed": 42, "effort": "medium", "repeat_fraction": .05,
+            "chart_limit": None, "seed": 42, "effort": "medium", "repeat_fraction": .05,
             "answer_max_output_tokens": 2048, "grounding_max_output_tokens": 12000,
             "max_shard_mb": 150, "tasks": [{"custom_id": "task1"}],
             "sources": [{"path": str(self.source), "sha256": pipeline.digest(self.source)}],
@@ -32,6 +32,7 @@ class PipelineTests(unittest.TestCase):
     def write_manifest(self):
         self.run.mkdir(exist_ok=True)
         (self.run / "manifest.json").write_text(json.dumps(self.manifest))
+        (self.run / "records.jsonl").write_text(json.dumps({"chart_id": "chart1"}) + "\n")
 
     def execute(self, command, run, options=None):
         self.calls.append(command)
@@ -126,6 +127,8 @@ class PipelineTests(unittest.TestCase):
         defaults = pipeline.parse_args([])
         self.assertEqual(defaults.inputs, [pipeline.DEFAULT_INPUT])
         self.assertEqual(defaults.run, pipeline.DEFAULT_RUN)
+        self.assertIsNone(defaults.chart_limit)
+        self.assertNotIn("--chart-limit", pipeline.prepare_options(defaults))
 
     def test_resume_uses_frozen_model_but_explicit_mismatch_is_rejected(self):
         self.write_manifest()

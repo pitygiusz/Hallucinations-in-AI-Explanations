@@ -412,6 +412,15 @@ def joined(run: Path, manifest: dict[str, Any]) -> tuple[list[dict[str, Any]], d
     result = []
     for record in lines(run / "records.jsonl"):
         item = dict(record)
+        # Frozen records may contain an absolute path from the machine that
+        # prepared the run. Resolve its outputs/ suffix after moving the repo;
+        # never rewrite the frozen records or accept different image bytes.
+        saved_image = Path(record["image_path"])
+        if not saved_image.is_file() and "outputs" in saved_image.parts:
+            suffix = saved_image.parts[saved_image.parts.index("outputs"):]
+            relocated = ROOT.joinpath(*suffix)
+            if relocated.is_file() and digest(relocated.read_bytes()) == record["image_sha256"]:
+                item["image_path"] = str(relocated)
         answer = outcomes.get(record["response_id"] + "-answer-0", {})
         ground = outcomes.get(record["response_id"] + "-grounding-0", {})
         av = answer.get("judgment", {}).get("verdict")

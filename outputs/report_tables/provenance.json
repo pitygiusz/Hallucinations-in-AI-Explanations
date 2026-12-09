@@ -1,0 +1,14 @@
+{
+  "input_sha256": {
+    "outputs/judge/consolidated/gemma/manifest.json": "f7bff2e32c29ba1cf7bc07a8b7faaee19ad17826c2e25077287085a1f0cfa81f",
+    "outputs/judge/consolidated/gemma/records.jsonl": "86764682f32cbe27242503859ea3b6fce87a75224db21f3da1f25b92e53b177a",
+    "outputs/judge/consolidated/gemma/judgments.jsonl": "76ee99eae3a418cb1216a367bbf75351a5e588f108bd6a6bce0d23df59a18865",
+    "outputs/judge/openai_qwen_full_v6/manifest.json": "c10fe3b4ce3145ed15a9ff5228205edbfca5f0714113884aecd4c437df69ecce",
+    "outputs/judge/openai_qwen_full_v6/records.jsonl": "451416ad4b998310cea94a1263b30a9172aeb24025273264f757abf80b5fa0e5",
+    "outputs/judge/openai_qwen_full_v6/judgments.jsonl": "9a4b683efbc4a6d7f580f5db237f76e638517fb42644e0c09c0f4db6b31c4718"
+  },
+  "unit": "chart-question pair",
+  "seed": 42,
+  "bootstrap_replicates": 2000,
+  "metrics_source": "judge_common.metric_values / estimate"
+}

@@ -31,11 +31,18 @@ explanation shown to the user, and any separately returned reasoning text.
    generation settings and source evidence, and report uncertainty clustered by
    chart, including paired comparisons on questions both strategies answer correctly.
 
-## Planned outcomes and scope
+## Current status and scope
 
-The intended deliverables are sets of chart explanations, a
-reproducible comparison of the four strategies, and an analysis of explanation
-errors and computational costs. 
+As of 9 December 2026, Phase 2 generation and automated evaluation are complete:
+**250 matched chart–question pairs × 4 strategies × 2 models = 2,000 response
+records**. The deliverables include the automatically annotated response corpus,
+a reproducible comparison of the four strategies, and analyses of explanation
+errors and computational costs. The report source is [Phase2/report.tex](Phase2/report.tex).
+
+Independent human annotation and validation of the automated judge are **planned
+for Phase 3**, with completion targeted for 8 January 2027. The current results
+are exploratory automatic assessments, not independently human-validated ground
+truth. Human-checked chart-type subgroup comparisons also remain planned work.
 
 We evaluate the text models produce. Returned reasoning is not treated as
 evidence of how a model internally reaches its answer. We distinguish clear
@@ -46,11 +53,13 @@ explanations or verification necessarily improve reliability.
 
 | Location | Contents |
 | --- | --- |
+| [Experiments/run_full_pipeline.py](Experiments/run_full_pipeline.py) | End-to-end download, CUDA generation, Batch judging, and statistics entry point. |
 | [Experiments/local/](Experiments/local/) | LM Studio pipelines, local notebooks, and the chart-image exporter. |
 | [CUDA generation scripts](Experiments/eden/) | Standalone Gemma and Qwen generation scripts for CUDA. |
 | [Experiments/batch_api/](Experiments/batch_api/) | Judge schema, OpenAI Batch runner, workflow guide, and offline tests. |
+| [Code/](Code/) | Seven analysis notebooks: generation EDA, judge-result analysis, and runtime/token analysis for each model, plus matched Gemma–Qwen examples; recorded analysis environment. |
 | [Phase1/](Phase1/) | Project brief, literature and dataset notes, requirements, feedback, and Q&A. |
-| [Phase2/](Phase2/) | Presentation PDFs, presentation scripts, and the pilot-analysis PDF. |
+| [Phase2/](Phase2/) | [Report source](Phase2/report.tex), LaTeX appendices, result and error-example data, presentation PDFs/scripts, and the pilot-analysis PDF. |
 | [rules/](rules/) | Course rules, assessment criteria, reproducibility checklist, and editorial guidance. |
 | [outputs/](outputs/) | Saved experiment JSON, chart images, and generated evaluation artifacts. |
 
@@ -63,6 +72,17 @@ Server with at least one CUDA-capable GPU with 32GB VRAM, 32 GB system RAM, and 
 
 Set `OPENAI_API_KEY` and `OPENAI_MODEL_ID` in `.env` (see [.env.example](.env.example));
 add `HF_TOKEN` if model access requires it. Internet is needed; OpenAI judging is paid.
+
+The report and archived judge manifests use **`gpt-6-luna` with reasoning effort
+`medium`**. For report-matching judge configuration, set:
+
+```dotenv
+OPENAI_MODEL_ID=gpt-6-luna
+```
+
+The current [.env.example](.env.example) instead suggests `gpt-6.2-sol`; override
+that value explicitly when matching the reported judge. The judge runner defaults
+to `medium` effort. A different judge model defines a new evaluation configuration.
 
 ### Install and run
 
@@ -79,6 +99,28 @@ Default settings: **25 shared charts × 4 strategies × 2 models**, 4096
 generation tokens. 
 
 Outputs: `outputs/full_pipeline/default/`, including `summary.json`.
+
+This default is a fresh 25-chart run; the report uses two archived 125-chart
+batches per generator, with original 1536-token calls and selective 4096-token
+repairs. The first batch used seed **`20261117`**; the second used
+**`20261126`** and explicitly excluded all charts from the first batch using
+`--exclude-from`. Both generators used the same chart–question pairs in each
+batch, giving 250 distinct pairs overall. The fresh-generation examples below
+are convenience runs, not a reconstruction of this two-batch generation and
+selective-repair procedure.
+
+To reproduce the report's strategy accuracy, explanation-error rates,
+conditional H and eligible denominators from those saved results, run offline:
+
+```bash
+python -m pip install -r requirements-judge.txt
+python Experiments/batch_api/reproduce_report_tables.py
+```
+
+The command reads `outputs/judge/consolidated/gemma/` and
+`outputs/judge/openai_qwen_full_v6/`, checks paired record identities and writes
+`outputs/report_tables/strategy_metrics.csv` plus input hashes. No GPU or API key
+is needed. Retain the original Gemma judge folders referenced by its frozen manifest.
 
 
 
@@ -97,7 +139,21 @@ Run the commands below from the repository root.
 
 The judge dependencies are separate from the generation dependencies; install
 both requirement files if using both workflows in one environment. The notebooks
-need a Jupyter-capable environment with the generation dependencies installed.
+can be reproduced with the recorded analysis environment (Python 3.12):
+
+```bash
+python -m pip install -r requirements-notebooks.txt
+python -m jupyter nbconvert --to notebook --execute --inplace Code/gemma_runtime_token_eda.ipynb
+```
+
+Run from the repository root; replace the notebook name to execute another analysis.
+Keep the saved `outputs/consolidated/` generation data and original judge run folders
+in place: the consolidated judge manifest references their frozen request shards.
+Tokenizers use the saved model revisions; first use may need Hugging Face access.
+Package versions are also recorded in [notebook_environment.json](Code/notebook_environment.json).
+Analyses do not call the judge API. Token counts describe saved generated text;
+verification combines draft and check. Original strategy timings include preprocessing;
+repaired verification timings can be reconstructed from available call timers.
 
 | Default | Local pipelines | CUDA scripts |
 | --- | --- | --- |
@@ -229,6 +285,30 @@ python Experiments/batch_api/openai_batch_judge.py prepare \
 Preparation is local, `submit` sends paid Batch
 requests. The terminal can then be closed. Check `status` later, run `collect`
 when batches reach `completed`, then run `report`. Use a fresh run directory.
+To repair failed judge requests immediately through Responses API (Gemma or Qwen),
+run the following after `collect`; use `--dry-run` to preview without API calls:
+
+```bash
+python Experiments/batch_api/openai_responses_retry.py --run outputs/judge/openai_gemma_remaining225_v6
+python Experiments/batch_api/openai_batch_judge.py report --run outputs/judge/openai_gemma_remaining225_v6
+```
+
+Repairs reuse the frozen batch settings, skip valid judgments, and checkpoint each
+paid call. A later `collect` preserves repairs. Raw responses and usage are saved
+in the same run; use the corresponding `--run` for Qwen. Do not run `collect` or
+another judge writer concurrently. After an interrupted call with an unknown
+outcome, inspect it before deliberately using `--retry-uncertain`.
+
+Consolidate Gemma's judge runs and recalculate pooled statistics offline:
+
+```bash
+python Experiments/batch_api/consolidate_judge_results.py
+```
+
+Outputs are saved in `outputs/judge/consolidated/gemma/`; originals remain intact.
+Use `--refresh` after downloading new judgments. For another model, pass
+`--runs RUN1 RUN2 --output outputs/judge/consolidated/qwen`.
+
 See the [judge workflow](Experiments/batch_api/judge_workflow.md)
 for execution, human validation and evaluation.
 
@@ -236,5 +316,5 @@ for execution, human validation and evaluation.
 
 ### Contribution
 
-This project was developed by Piotr Jurczyk, Krzysztof Krawiec, Jan Wyzrykowski and Tomasz Żochowski drung Natural Language Processing course at the Warsaw University of Technology. 
+This project was developed by Piotr Jurczyk, Krzysztof Krawiec, Jan Wyrzykowski and Tomasz Żochowski during the Natural Language Processing course at the Warsaw University of Technology.
 
